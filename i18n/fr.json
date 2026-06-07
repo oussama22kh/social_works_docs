@@ -1,0 +1,507 @@
+{
+  "_meta": { "lang": "fr", "dir": "ltr", "name": "Français" },
+  "shared": {
+    "logo_alt": "Gestion des Programmes Sociaux",
+    "switcher_label": "Langue",
+    "search": {
+      "no_results": "Aucune section correspondante.",
+      "placeholder": "Rechercher dans la documentation..."
+    },
+    "navbar": {
+      "home": "Accueil",
+      "docs": "Docs",
+      "features": "Fonctionnalités",
+      "actors": "Acteurs",
+      "workflow": "Comment ça marche"
+    },
+    "footer": {
+      "copyright": "2026 Gestion des Programmes Sociaux — Module Odoo 18.0",
+      "github": "GitHub",
+      "docs": "Documentation"
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Module Odoo 18.0",
+      "title1": "Gestion des",
+      "title2": "Programmes Sociaux",
+      "subtitle": "Gérez les programmes d'assistance sociale de bout en bout — des demandes des bénéficiaires et de leur vérification au traitement des paiements et à la comptabilité.",
+      "cta_explore": "Explorer les fonctionnalités",
+      "cta_see": "Voir comment ça marche"
+    },
+    "features": {
+      "tag": "Ce qu'il fait",
+      "title": "Tout ce dont vous avez besoin pour gérer des programmes sociaux",
+      "subtitle": "Un ensemble d'outils complet construit sur Odoo 18.0 pour gérer les programmes d'aide sociale à grande échelle.",
+      "items": [
+        { "title": "Gestion des Programmes", "desc": "Créez et gérez des programmes d'assistance avec des budgets configurables, des types de prestations, des conditions d'éligibilité et des partenaires assignés." },
+        { "title": "Flux de Demande", "desc": "Formulaires de demande multi-étapes avec des champs dynamiques, des téléchargements de documents, le suivi des progrès et des notifications de statut tout au long du cycle de vie." },
+        { "title": "Accès Basé sur les Rôles", "desc": "Quatre acteurs distincts — Manager, Agent, Comptable et Employé — chacun avec des permissions et des flux de travail sur mesure." },
+        { "title": "Budget et Comptabilité", "desc": "Suivez les budgets par programme avec une utilisation en temps réel. Traitez les paiements et enregistrez les transactions comptables avec des pistes d'audit complètes." },
+        { "title": "Avances et Prêts", "desc": "Effectuez des paiements anticipés et gérez des prêts avec des échéanciers de remboursement, le suivi des soldes et la génération de PV (procès-verbal)." },
+        { "title": "Portail Libre-Service", "desc": "Les bénéficiaires parcourent les programmes, soumettent des demandes, téléchargent des documents et suivent leur statut via une interface de portail responsive." },
+        { "title": "Tableau de Bord en Direct", "desc": "Un aperçu rapide de la santé financière, du pipeline des demandes et des alertes des éléments nécessitant une attention, sur un seul écran." },
+        { "title": "Champs Personnalisés", "desc": "Créez des champs employés dynamiques sans code. Les champs s'intègrent aux formulaires de demande et se synchronisent automatiquement avec les profils RH." }
+      ]
+    },
+    "actors": {
+      "tag": "Qui l'utilise",
+      "title": "Quatre Rôles, Un Système",
+      "subtitle": "Chaque rôle dispose d'un ensemble de capacités distinct dans le cycle de vie de la demande.",
+      "items": [
+        { "name": "Manager", "role": "Directeur des Programmes Sociaux", "desc": "Contrôle total : créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes et superviser toutes les opérations.", "tag": "Contrôle Total" },
+        { "name": "Agent", "role": "Agent Social", "desc": "Réviser et vérifier les demandes, vérifier les documents soumis, gérer les organisations partenaires et faire avancer les demandes dans le pipeline.", "tag": "Vérification" },
+        { "name": "Comptable", "role": "Utilisateur Comptable", "desc": "Traiter les paiements, créer des transactions comptables, surveiller les budgets, exécuter des rapports financiers et gérer le traitement des paiements groupés.", "tag": "Financier" },
+        { "name": "Employé", "role": "Bénéficiaire", "desc": "Parcourir les programmes actifs via le portail, remplir des demandes multi-étapes, télécharger des documents et suivre le statut de la demande.", "tag": "Utilisateur Portail" }
+      ]
+    },
+    "workflow": {
+      "tag": "Cycle de Vie de la Demande",
+      "title": "Comment ça marche",
+      "subtitle": "Un flux fluide de la soumission de la demande au paiement, chaque acteur gérant sa partie.",
+      "steps": [
+        { "label": "Brouillon", "actor": "L'employé démarre" },
+        { "label": "Soumis", "actor": "L'employé soumet" },
+        { "label": "En Révision", "actor": "L'agent révise" },
+        { "label": "Vérifié", "actor": "L'agent vérifie" },
+        { "label": "Accepté", "actor": "Le manager approuve" },
+        { "label": "Payé", "actor": "Le comptable paie" },
+        { "label": "Rejeté", "actor": "Agent / Manager" }
+      ]
+    },
+    "stats": {
+      "items": [
+        { "value": "20+", "label": "Modèles Définis" },
+        { "value": "19", "label": "Fichiers Vue XML" },
+        { "value": "4", "label": "Rôles d'Acteur" },
+        { "value": "18.0", "label": "Version Odoo" }
+      ]
+    },
+    "cta": {
+      "title": "Prêt à commencer ?",
+      "subtitle": "Lisez la documentation complète pour des guides étape par étape couvrant chaque rôle et fonctionnalité.",
+      "btn_docs": "Lire la documentation",
+      "btn_github": "Voir sur GitHub"
+    }
+  },
+  "docs": {
+    "overview": {
+      "title": "Vue d'ensemble",
+      "subtitle": "Ce que fait la Gestion des Programmes Sociaux.",
+      "body": "Le module Gestion des Programmes Sociaux est une application Odoo 18.0 pour gérer les programmes d'assistance et de bien-être social. Il gère le cycle de vie complet : création de programmes avec budgets et conditions, traitement des demandes des bénéficiaires via des flux de travail multi-étapes, gestion des paiements avec intégration comptable, et fourniture d'un portail libre-service pour les demandeurs."
+    },
+
+    "toc": {
+      "overview": "Vue d'ensemble",
+      "manager": "Manager",
+      "mgr_create_program": "Créer un Programme",
+      "mgr_workflow_steps": "Étapes du Flux",
+      "mgr_conditions": "Conditions d'Éligibilité",
+      "mgr_budgets": "Gérer les Budgets",
+      "mgr_applications": "Accepter / Rejeter",
+      "mgr_custom_fields": "Champs Personnalisés",
+      "mgr_scenarios": "Scénarios",
+      "agent": "Agent",
+      "agt_review": "Réviser les Demandes",
+      "agt_verify": "Vérifier les Demandes",
+      "agt_reject": "Rejeter les Demandes",
+      "agt_partners": "Gérer les Partenaires",
+      "agt_scenarios": "Scénarios",
+      "accountant": "Comptable",
+      "acc_payment": "Traiter un Paiement",
+      "acc_bulk": "Paiements Groupés",
+      "acc_transactions": "Transactions Comptables",
+      "acc_budgets": "Surveillance des Budgets",
+      "acc_scenarios": "Scénarios",
+      "employee": "Employé",
+      "emp_portal": "Accéder au Portail",
+      "emp_browse": "Parcourir les Programmes",
+      "emp_apply": "Remplir une Demande",
+      "emp_docs": "Télécharger des Documents",
+      "emp_submit": "Soumettre et Suivre",
+      "emp_notifications": "Notifications",
+      "emp_scenarios": "Scénarios",
+      "actor_diff": "Comparaison des Rôles",
+      "lifecycle": "Cycle de Vie de la Demande",
+      "test_accounts": "Comptes de Test",
+      "troubleshooting": "Dépannage"
+    },
+    "manager": {
+      "title": "Guide du Manager",
+      "subtitle": "Accès complet — créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes.",
+      "credentials": "Identifiants de test : manager@uc2.dz / demo123",
+      "create_program": {
+        "title": "Créer un Programme",
+        "desc": "Les programmes définissent l'assistance offerte. Chaque programme a une catégorie, un type de prestation, un budget, des conditions d'éligibilité et un flux de demande multi-étapes.",
+        "steps": [
+          "Accédez à Programmes Sociaux → Programmes → Liste des Programmes",
+          "Cliquez sur Créer",
+          "Remplissez le Nom (ex: Aide Financière d'Urgence)",
+          "Entrez une Description expliquant qui est éligible et ce qui est fourni",
+          "Sélectionnez une Catégorie (Soutien Financier, Soutien Santé, Logement, etc.)",
+          "Choisissez un Type de Prestation",
+          "Définissez les Dates de Début et de Fin pour la période d'inscription",
+          "Réglez le Statut sur Actif pour le rendre visible aux demandeurs",
+          "Cliquez sur Enregistrer"
+        ],
+        "tip": "Un programme doit être Actif pour que les employés le voient sur le portail. Les programmes en brouillon sont uniquement visibles par les Managers."
+      },
+      "workflow_steps": {
+        "title": "Configurer les Étapes du Flux",
+        "desc": "Les étapes du flux définissent le formulaire multi-étapes que les demandeurs remplissent. Chaque étape contient un ensemble de champs.",
+        "steps": [
+          "Accédez à Programmes Sociaux → Programmes → Étapes du Flux",
+          "Cliquez sur Créer",
+          "Sélectionnez le Programme auquel appartient cette étape",
+          "Définissez l'Index (1 pour la première étape, 2 pour la deuxième, etc.)",
+          "Entrez le Nom (ex: Informations Personnelles)",
+          "Ajoutez une Description et des Instructions pour guider le demandeur",
+          "Sélectionnez les Champs à inclure dans cette étape (texte, nombre, date, fichier, etc.)",
+          "Répétez pour chaque étape du flux"
+        ],
+        "tip": "La dernière étape du flux doit être une page Révision et Soumission où les demandeurs révisent toutes leurs saisies avant la soumission finale."
+      },
+      "conditions": {
+        "title": "Définir les Conditions d'Éligibilité",
+        "desc": "Les conditions sont évaluées automatiquement lorsqu'un employé consulte un programme. Seuls les employés éligibles peuvent procéder à la demande.",
+        "steps": [
+          "Ouvrez un programme et allez dans l'onglet Conditions",
+          "Cliquez sur Ajouter une ligne",
+          "Sélectionnez un Chemin de Champ (ex: revenu employé, statut d'emploi)",
+          "Choisissez un Opérateur (égal, différent, supérieur, inférieur, contient)",
+          "Entrez la Valeur (ex: 30000 pour le seuil de revenu)",
+          "Les conditions multiples utilisent la logique ET — toutes doivent être remplies"
+        ],
+        "examples": [
+          { "condition": "Revenu inférieur à 30 000 DZD", "field": "revenu", "op": "≤", "val": "30000" },
+          { "condition": "Doit être au chômage", "field": "statut_emploi", "op": "=", "val": "chômeur" },
+          { "condition": "Au moins 3 personnes à charge", "field": "personnes_charge", "op": "≥", "val": "3" }
+        ]
+      },
+      "budgets": {
+        "title": "Gérer les Budgets",
+        "steps": [
+          "Accédez à Programmes Sociaux → Financier → Budgets",
+          "Cliquez sur Créer",
+          "Sélectionnez le Programme à budgéter",
+          "Entrez le Montant Total alloué",
+          "Définissez les Dates Début / Fin pour la période budgétaire",
+          "Cliquez sur Enregistrer"
+        ],
+        "desc": "Les budgets sont automatiquement réservés lorsqu'un Manager accepte une demande. Le tableau de bord montre l'utilisation en temps réel."
+      },
+      "applications": {
+        "title": "Accepter ou Rejeter les Demandes",
+        "steps": [
+          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Filtrez par statut : Vérifié",
+          "Ouvrez une demande et révisez toutes les informations et documents",
+          "Vérifiez l'onglet Budget pour confirmer la disponibilité des fonds",
+          "Cliquez sur Accepter pour approuver (le budget est réservé automatiquement)",
+          "Ou cliquez sur Rejeter et entrez un motif"
+        ]
+      },
+      "custom_fields": {
+        "title": "Champs Employés Personnalisés",
+        "steps": [
+          "Accédez à Programmes Sociaux → Configuration → Champs Employés Personnalisés",
+          "Cliquez sur Créer",
+          "Entrez un Nom Technique (ex: x_social_ccp_number)",
+          "Entrez un Libellé (nom d'affichage pour les utilisateurs)",
+          "Choisissez un Type : Char, Entier, Flottant, Date, Booléen, Sélection, Binaire",
+          "Pour le type Sélection, entrez les options comme [('val1', 'Libellé 1'), ('val2', 'Libellé 2')]",
+          "Cliquez sur Enregistrer"
+        ],
+        "desc": "Les champs personnalisés peuvent être ajoutés aux étapes du flux dans n'importe quel programme. Les valeurs saisies par les demandeurs se synchronisent avec leur profil employé."
+      },
+      "scenarios": {
+        "title": "Scénarios Courants",
+        "scenario1": "Créer un nouveau programme d'aide au logement : 1. Créer un programme avec la catégorie Aide au Logement. 2. Ajouter un flux de 3 étapes (Infos Perso, Détails Logement, Documents). 3. Ajouter un champ personnalisé RIB à l'Étape 2. 4. Définir le budget à 75 000 DZD. 5. Activer le programme."
+      }
+    },
+    "agent": {
+      "title": "Guide de l'Agent",
+      "subtitle": "Réviser, vérifier et gérer les demandes tout au long du pipeline.",
+      "credentials": "Identifiants de test : agent@uc2.dz / demo123",
+      "review": {
+        "title": "Réviser une Demande Soumise",
+        "steps": [
+          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Filtrez la liste par statut : Soumis",
+          "Cliquez sur une demande pour l'ouvrir",
+          "Vérifiez que tous les champs du formulaire sont complètement remplis",
+          "Révisez les documents téléchargés — vérifiez qu'ils sont lisibles et valides",
+          "Cliquez sur Passer en Révision"
+        ],
+        "warn": "Si une demande manque de documents requis ou contient des informations invalides, ne la passez PAS en Révision. Rejetez-la plutôt avec un motif clair."
+      },
+      "verify": {
+        "title": "Vérifier une Demande",
+        "steps": [
+          "Filtrez les demandes par statut : En Révision",
+          "Ouvrez la demande",
+          "Recroisez les informations de l'employé avec les données soumises",
+          "Vérifiez les champs numériques (numéro CCP, RIB, valeurs de revenu)",
+          "Confirmez que tous les documents requis sont téléchargés et non corrompus",
+          "Cliquez sur Vérifier pour passer la demande au statut Vérifié"
+        ],
+        "desc": "Une fois vérifiée, la demande devient disponible pour l'approbation du Manager."
+      },
+      "reject": {
+        "title": "Rejeter une Demande",
+        "steps": [
+          "Ouvrez la demande que vous souhaitez rejeter",
+          "Cliquez sur Rejeter",
+          "Entrez un motif clair (ex: Relevé bancaire manquant, Revenu dépasse la limite du programme)",
+          "Le motif de rejet est enregistré et visible par l'employé sur le portail"
+        ]
+      },
+      "partners": {
+        "title": "Gérer les Organisations Partenaires",
+        "steps": [
+          "Accédez à Programmes Sociaux → Contacts → Partenaires",
+          "Cliquez sur Créer pour ajouter un nouveau partenaire",
+          "Remplissez le nom de l'entreprise, l'adresse et les coordonnées",
+          "Assignez des partenaires aux programmes via l'onglet Partenaires du programme",
+          "Les demandeurs sélectionnent leur partenaire préféré lorsqu'il y en a plusieurs"
+        ],
+        "tip": "Si un programme n'a qu'un seul partenaire, le demandeur le voit pré-sélectionné. Avec plusieurs partenaires, une liste déroulante apparaît sur le formulaire de demande."
+      },
+      "scenarios": {
+        "title": "Scénarios Courants",
+        "scenario1": "Réviser une demande d'aide financière d'urgence : 1. Afficher toutes les demandes soumises. 2. Ouvrir une demande pour l'Aide Financière d'Urgence. 3. Vérifier la pièce d'identité, le justificatif de revenus et le relevé bancaire. 4. Passer en Révision. 5. Recroiser le numéro CCP et le revenu. 6. Vérifier la demande."
+      }
+    },
+    "accountant": {
+      "title": "Guide du Comptable",
+      "subtitle": "Traiter les paiements, gérer les transactions comptables et surveiller les budgets.",
+      "credentials": "Identifiants de test : accountant@uc2.dz / demo123",
+      "payment": {
+        "title": "Traiter un Paiement Unique",
+        "steps": [
+          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Filtrez par statut : Accepté",
+          "Ouvrez la demande",
+          "Révisez le montant de la prestation et les détails du demandeur",
+          "Cliquez sur Marquer comme Payé",
+          "Sélectionnez le Mode de Paiement et entrez la date de paiement",
+          "Cliquez sur Confirmer"
+        ],
+        "desc": "Le statut de la demande passe à Payé et le montant dépensé se met à jour sur le budget."
+      },
+      "bulk": {
+        "title": "Traitement des Paiements Groupés",
+        "steps": [
+          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Filtrez par statut : Accepté",
+          "Sélectionnez plusieurs demandes en utilisant les cases à cocher",
+          "Utilisez le menu Actions en haut",
+          "Choisissez Marquer comme Payé (Groupe)",
+          "Des écritures comptables groupées sont générées automatiquement"
+        ]
+      },
+      "transactions": {
+        "title": "Transactions Comptables",
+        "steps": [
+          "Accédez à Programmes Sociaux → Comptabilité → Transactions Comptables",
+          "Cliquez sur Créer pour enregistrer une transaction manuelle (générées automatiquement pour les paiements)",
+          "Liez la transaction à une Demande, un Partenaire ou une Avance",
+          "Entrez le Montant, la Date et le Mode de Paiement",
+          "Ajoutez une Référence pour l'audit"
+        ],
+        "desc": "Les transactions fournissent une piste d'audit financière complète intégrée au module comptable d'Odoo."
+      },
+      "budgets": {
+        "title": "Surveillance des Budgets",
+        "steps": [
+          "Accédez à Programmes Sociaux → Financier → Budgets",
+          "Affichez les colonnes Montant Total, Dépensé et Restant pour chaque programme",
+          "Utilisez le Tableau de Bord pour une vue d'ensemble de tous les budgets, des pourcentages d'utilisation et du pipeline des demandes"
+        ]
+      },
+      "scenarios": {
+        "title": "Scénarios Courants",
+        "scenario1": "Traiter les paiements et réviser le budget : 1. Filtrer les demandes par Accepté. 2. Ouvrir une demande d'aide financière d'urgence approuvée. 3. Marquer comme Payé et enregistrer le mode de paiement. 4. Créer la transaction comptable correspondante. 5. Accéder au Tableau de Bord et réviser dépensé vs restant."
+      }
+    },
+    "employee": {
+      "title": "Guide de l'Employé (Portail)",
+      "subtitle": "Parcourir les programmes, postuler, télécharger des documents et suivre vos demandes via le portail.",
+      "credentials": "Identifiants de test : employee@uc2.dz / demo123",
+      "portal": {
+        "title": "Accéder au Portail",
+        "steps": [
+          "Connectez-vous sur /web/login ou directement sur /my/home",
+          "La page d'accueil du portail affiche quatre cartes :"
+        ],
+        "cards": [
+          { "name": "Programmes Disponibles", "url": "/my/programs", "desc": "Nombre de programmes actifs auxquels vous pouvez postuler" },
+          { "name": "Mes Demandes", "url": "/my/applications", "desc": "Demandes actives et brouillons" },
+          { "name": "Historique", "url": "/my/applications/history", "desc": "Demandes terminées, acceptées, payées et rejetées" },
+          { "name": "Mes Dépenses", "url": "/my/expenses", "desc": "Rapports de dépenses" }
+        ]
+      },
+      "browse": {
+        "title": "Parcourir les Programmes Disponibles",
+        "steps": [
+          "Cliquez sur Programmes Disponibles sur la page d'accueil du portail",
+          "Parcourez les cartes de programme affichant le nom, la catégorie, le type de prestation et la description",
+          "Utilisez les étiquettes de catégorie en haut pour filtrer (ex: Soutien Financier, Soutien Santé)",
+          "Cliquez sur Voir les Détails sur une carte de programme pour voir les informations complètes"
+        ]
+      },
+      "apply": {
+        "title": "Remplir une Demande",
+        "steps": [
+          "Depuis la page de détails d'un programme, cliquez sur Postuler Maintenant",
+          "Si le programme a des options de prestation, sélectionnez d'abord votre choix préféré",
+          "Si le programme a des partenaires, sélectionnez-en un dans la liste déroulante",
+          "Complétez chaque étape du flux dans l'ordre",
+          "Les champs du formulaire s'affichent selon leur type :"
+        ],
+        "field_types": [
+          { "type": "Texte (Char)", "desc": "Champ de saisie texte — pré-rempli depuis le profil s'il s'agit d'un champ de profil" },
+          { "type": "Entier / Flottant", "desc": "Champ numérique avec validation" },
+          { "type": "Date", "desc": "Sélecteur de date" },
+          { "type": "Booléen", "desc": "Boutons Oui/Non" },
+          { "type": "Sélection", "desc": "Liste déroulante avec choix prédéfinis" },
+          { "type": "Montant / Montant Demandé", "desc": "Champ numérique avec symbole de devise et affichage de calcul en direct" },
+          { "type": "Pièce Jointe", "desc": "Téléchargement de fichier avec aperçu (PDF, JPG, PNG)" }
+        ],
+        "tip": "Les champs marqués d'un * sont obligatoires. Vous ne pouvez pas soumettre la demande sans les remplir."
+      },
+      "documents": {
+        "title": "Télécharger des Documents",
+        "steps": [
+          "Pour les champs de pièce jointe, cliquez sur le champ de fichier pour sélectionner un fichier depuis votre appareil",
+          "Formats acceptés : PDF, JPG, JPEG, PNG",
+          "Après le téléchargement, vous pouvez prévisualiser les images en ligne ou télécharger les PDF",
+          "Pour remplacer un fichier, téléchargez-en un nouveau — l'ancien est automatiquement remplacé"
+        ]
+      },
+      "submit": {
+        "title": "Soumettre et Suivre",
+        "steps": [
+          "À n'importe quelle étape, cliquez sur Enregistrer pour sauvegarder votre progrès en brouillon",
+          "Utilisez Précédent et Suivant pour naviguer entre les étapes",
+          "Une barre de progrès en haut montre votre pourcentage d'achèvement et le statut de l'étape",
+          "Sur la dernière étape, cliquez sur Soumettre pour envoyer la demande",
+          "Après la soumission, allez sur Mes Demandes pour voir le statut actuel"
+        ]
+      },
+      "notifications": {
+        "title": "Notifications",
+        "steps": [
+          "Une icône de cloche dans la barre de navigation du portail affiche le nombre de notifications non lues",
+          "Cliquez sur la cloche pour ouvrir le menu déroulant des notifications",
+          "Les notifications apparaissent lorsque le statut de votre demande change",
+          "Cliquez sur Tout Marquer comme Lu ou Voir Toutes les Notifications pour la liste complète"
+        ]
+      },
+      "scenarios": {
+        "title": "Scénarios Courants",
+        "scenario1": "Postuler pour une aide financière d'urgence : 1. Connectez-vous au portail sur /my/programs. 2. Sélectionnez l'Aide Financière d'Urgence. 3. Complétez les 5 étapes du flux (Infos Perso, Famille, Emploi, Documents, Révision). 4. Téléchargez la pièce d'identité, le justificatif de revenus et le relevé bancaire. 5. Soumettez la demande et recevez la confirmation.",
+        "scenario2": "Suivre le statut de votre demande : 1. Allez sur Mes Demandes. 2. Voyez la progression du statut : Brouillon → Soumis → En Révision → Vérifié → Accepté → Payé. 3. Cliquez sur une demande acceptée pour voir les détails du paiement. 4. Mettez à jour vos informations de profil à tout moment via Mon Profil."
+      }
+    },
+    "actor_diff": {
+      "title": "Comparaison des Rôles",
+      "subtitle": "Ce que chaque rôle peut et ne peut pas faire parmi toutes les fonctionnalités.",
+      "headers": ["Capacité", "Manager", "Agent", "Comptable", "Employé"],
+      "manager_label": "Manager",
+      "agent_label": "Agent",
+      "accountant_label": "Comptable",
+      "employee_label": "Employé",
+      "full": "✓ Accès complet",
+      "read": "✓ Lecture seule",
+      "none": "—",
+      "portal_only": "Portail uniquement",
+      "rows": [
+        { "feature": "Créer des Programmes", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Modifier des Programmes", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Activer / Désactiver des Programmes", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Créer des Étapes de Flux", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Définir des Conditions d'Éligibilité", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Créer / Modifier des Budgets", "manager": "full", "agent": "none", "accountant": "read", "employee": "none" },
+        { "feature": "Voir les Budgets", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" },
+        { "feature": "Réviser les Demandes", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Vérifier les Demandes", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Rejeter les Demandes", "manager": "full", "agent": "full", "accountant": "none", "employee": "none" },
+        { "feature": "Accepter les Demandes", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Marquer les Demandes comme Payées", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "Traiter des Paiements Groupés", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "Créer des Transactions Comptables", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "Voir les Transactions Comptables", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" },
+        { "feature": "Gérer les Champs Personnalisés", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Gérer les Partenaires", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Voir les Bénéficiaires", "manager": "full", "agent": "read", "accountant": "read", "employee": "none" },
+        { "feature": "Créer des Bénéficiaires", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Accéder au Portail", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Soumettre des Demandes", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Télécharger des Documents", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Voir le Statut de sa Demande", "manager": "full", "agent": "full", "accountant": "read", "employee": "portal_only" },
+        { "feature": "Voir Toutes les Demandes", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Modifier son Profil", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Voir le Tableau de Bord", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Cycle de Vie de la Demande",
+      "subtitle": "Le chemin complet qu'une demande emprunte de la création au paiement.",
+      "steps": [
+        { "label": "Brouillon", "actor": "L'employé démarre" },
+        { "label": "Soumis", "actor": "L'employé soumet" },
+        { "label": "En Révision", "actor": "L'agent révise" },
+        { "label": "Vérifié", "actor": "L'agent vérifie" },
+        { "label": "Accepté", "actor": "Le manager approuve" },
+        { "label": "Payé", "actor": "Le comptable paie" },
+        { "label": "Rejeté", "actor": "Agent / Manager" }
+      ],
+      "status_details": "Détails des Statuts",
+      "status_table": [
+        { "status": "Brouillon", "who": "Employé", "what": "La demande est commencée, pas encore soumise. Peut être reprise plus tard." },
+        { "status": "Soumis", "who": "Employé", "what": "L'employé a complété toutes les étapes et soumis. Maintenant visible par l'agent." },
+        { "status": "En Révision", "who": "Agent", "what": "L'agent révise activement les documents. Notification envoyée à l'employé." },
+        { "status": "Vérifié", "who": "Agent", "what": "L'agent a confirmé que toutes les informations sont correctes. Prêt pour le manager." },
+        { "status": "Accepté", "who": "Manager", "what": "Le manager a approuvé. Le budget est réservé automatiquement." },
+        { "status": "Payé", "who": "Comptable", "what": "Paiement traité et transaction comptable enregistrée." },
+        { "status": "Rejeté", "who": "Agent / Manager", "what": "Rejeté avec motif. L'employé voit le motif sur le portail." }
+      ],
+      "tip": "Une demande rejetée ne peut pas être resoumise. L'employé doit créer une nouvelle demande."
+    },
+    "test_accounts": {
+      "title": "Comptes de Test",
+      "subtitle": "Comptes de démonstration préconfigurés pour tester tous les rôles.",
+      "headers": ["Rôle", "Nom", "Email", "Mot de Passe"],
+      "rows": [
+        { "role": "Manager", "name": "Mohamed Amine Khelifi", "email": "manager@uc2.dz", "pass": "demo123", "badge": "purple" },
+        { "role": "Agent", "name": "Amina Zohra Boudraa", "email": "agent@uc2.dz", "pass": "demo123", "badge": "blue" },
+        { "role": "Comptable", "name": "Youcef Hadj", "email": "accountant@uc2.dz", "pass": "demo123", "badge": "red" },
+        { "role": "Employé", "name": "Lynda Boudjemaa", "email": "employee@uc2.dz", "pass": "demo123", "badge": "green" }
+      ]
+    },
+    "table_headers": {
+      "example": "Exemple",
+      "field": "Champ",
+      "op": "Op",
+      "value": "Valeur",
+      "card": "Carte",
+      "link": "Lien",
+      "shows": "Affiche",
+      "field_type": "Type de Champ",
+      "how_it_appears": "Apparence",
+      "who_acts": "Qui agit",
+      "what_happens": "Ce qui se passe"
+    },
+    "troubleshooting": {
+      "title": "Dépannage",
+      "subtitle": "Problèmes courants et comment les résoudre.",
+      "items": [
+        { "title": "Le portail affiche Aucun programme disponible", "body": "Vérifiez que : Un programme existe avec Statut = Actif. Le programme a un Type de Prestation configuré. La date actuelle est dans les dates Début / Fin du programme. L'employé remplit toutes les conditions d'éligibilité." },
+        { "title": "Le téléchargement de document échoue", "body": "Formats acceptés : PDF, JPG, JPEG, PNG. La taille maximale du fichier est limitée par la configuration système d'Odoo (défaut 30 Mo)." },
+        { "title": "L'utilisateur ne voit pas les éléments du menu portail", "body": "Assurez-vous que l'utilisateur a le groupe Employé des Programmes Sociaux assigné via Paramètres → Utilisateurs → Groupes." },
+        { "title": "Le budget ne diminue pas après acceptation", "body": "La réservation du budget se fait automatiquement quand un Manager accepte une demande. Vérifiez que le statut de la demande est Accepté et que le programme a un budget actif." }
+      ]
+    }
+  }
+}

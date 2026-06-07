@@ -1,0 +1,507 @@
+{
+  "_meta": { "lang": "en", "dir": "ltr", "name": "English" },
+  "shared": {
+    "logo_alt": "Social Program Management",
+    "switcher_label": "Language",
+    "search": {
+      "no_results": "No matching sections.",
+      "placeholder": "Search docs..."
+    },
+    "navbar": {
+      "home": "Home",
+      "docs": "Docs",
+      "features": "Features",
+      "actors": "Actors",
+      "workflow": "How It Works"
+    },
+    "footer": {
+      "copyright": "2026 Social Program Management — Odoo 18.0 Module",
+      "github": "GitHub",
+      "docs": "Documentation"
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Odoo 18.0 Module",
+      "title1": "Social Program",
+      "title2": "Management",
+      "subtitle": "Manage social assistance programs end-to-end — from beneficiary applications and verification to payment processing and accounting.",
+      "cta_explore": "Explore Features",
+      "cta_see": "See How It Works"
+    },
+    "features": {
+      "tag": "What It Does",
+      "title": "Everything You Need to Run Social Programs",
+      "subtitle": "A complete toolset built on Odoo 18.0 for managing welfare and assistance programs at scale.",
+      "items": [
+        { "title": "Program Management", "desc": "Create and manage assistance programs with configurable budgets, benefit types, eligibility conditions, and partner assignments." },
+        { "title": "Application Workflow", "desc": "Multi-step application forms with dynamic fields, document uploads, progress tracking, and status notifications throughout the lifecycle." },
+        { "title": "Role-Based Access", "desc": "Four distinct actors — Manager, Agent, Accountant, and Employee — each with tailored permissions and workflows." },
+        { "title": "Budget & Accounting", "desc": "Track budgets per program with real-time utilization. Process payments and record accounting transactions with full audit trails." },
+        { "title": "Advances & Loans", "desc": "Disburse advance payments and manage loans with repayment schedules, balance tracking, and PV generation." },
+        { "title": "Self-Service Portal", "desc": "Beneficiaries browse programs, submit applications, upload documents, and track status through a responsive portal interface." },
+        { "title": "Live Dashboard", "desc": "At-a-glance financial health, application pipeline funnel, and needs-attention alerts on a single overview screen." },
+        { "title": "Custom Fields", "desc": "Create dynamic employee fields without code. Fields integrate with application forms and auto-sync to HR profiles." }
+      ]
+    },
+    "actors": {
+      "tag": "Who Uses It",
+      "title": "Four Roles, One System",
+      "subtitle": "Each actor has a distinct set of capabilities within the application lifecycle.",
+      "items": [
+        { "name": "Manager", "role": "Social Programs Director", "desc": "Full control: create programs, manage budgets, configure workflows, accept or reject applications, and oversee all operations.", "tag": "Full Control" },
+        { "name": "Agent", "role": "Social Agent", "desc": "Reviews and verifies applications, checks submitted documents, manages partner organizations, and moves applications through the pipeline.", "tag": "Verification" },
+        { "name": "Accountant", "role": "Accounting User", "desc": "Processes payments, creates accounting transactions, monitors budgets, runs financial reports, and handles bulk payment processing.", "tag": "Financial" },
+        { "name": "Employee", "role": "Beneficiary", "desc": "Browses active programs through the portal, completes multi-step applications, uploads documents, and tracks application status.", "tag": "Portal User" }
+      ]
+    },
+    "workflow": {
+      "tag": "Application Lifecycle",
+      "title": "How It Works",
+      "subtitle": "A seamless flow from application submission to payment, with each actor handling their part.",
+      "steps": [
+        { "label": "Draft", "actor": "Employee" },
+        { "label": "Submitted", "actor": "Employee" },
+        { "label": "Under Review", "actor": "Agent" },
+        { "label": "Verified", "actor": "Agent" },
+        { "label": "Accepted", "actor": "Manager" },
+        { "label": "Paid", "actor": "Accountant" },
+        { "label": "Rejected", "actor": "Agent / Manager" }
+      ]
+    },
+    "stats": {
+      "items": [
+        { "value": "20+", "label": "Model Definitions" },
+        { "value": "19", "label": "XML View Files" },
+        { "value": "4", "label": "Actor Roles" },
+        { "value": "18.0", "label": "Odoo Version" }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Read the full documentation for step-by-step guides covering every role and feature.",
+      "btn_docs": "Read the Documentation",
+      "btn_github": "View on GitHub"
+    }
+  },
+  "docs": {
+    "overview": {
+      "title": "Overview",
+      "subtitle": "What Social Program Management does.",
+      "body": "The Social Program Management module is an Odoo 18.0 application for managing social assistance and welfare programs. It handles the full lifecycle: creating programs with budgets and conditions, processing beneficiary applications through multi-step workflows, managing payments with accounting integration, and providing a self-service portal for applicants."
+    },
+
+    "toc": {
+      "overview": "Overview",
+      "manager": "Manager",
+      "mgr_create_program": "Create a Program",
+      "mgr_workflow_steps": "Workflow Steps",
+      "mgr_conditions": "Eligibility Conditions",
+      "mgr_budgets": "Manage Budgets",
+      "mgr_applications": "Accept / Reject",
+      "mgr_custom_fields": "Custom Fields",
+      "mgr_scenarios": "Scenarios",
+      "agent": "Agent",
+      "agt_review": "Review Applications",
+      "agt_verify": "Verify Applications",
+      "agt_reject": "Reject Applications",
+      "agt_partners": "Manage Partners",
+      "agt_scenarios": "Scenarios",
+      "accountant": "Accountant",
+      "acc_payment": "Process a Payment",
+      "acc_bulk": "Bulk Payments",
+      "acc_transactions": "Accounting Transactions",
+      "acc_budgets": "Budget Monitoring",
+      "acc_scenarios": "Scenarios",
+      "employee": "Employee",
+      "emp_portal": "Access the Portal",
+      "emp_browse": "Browse Programs",
+      "emp_apply": "Fill Application",
+      "emp_docs": "Upload Documents",
+      "emp_submit": "Submit & Track",
+      "emp_notifications": "Notifications",
+      "emp_scenarios": "Scenarios",
+      "actor_diff": "Actor Comparison",
+      "lifecycle": "Application Lifecycle",
+      "test_accounts": "Test Accounts",
+      "troubleshooting": "Troubleshooting"
+    },
+    "manager": {
+      "title": "Manager Guide",
+      "subtitle": "Full access — create programs, manage budgets, configure workflows, accept or reject applications.",
+      "credentials": "Test credentials: manager@uc2.dz / demo123",
+      "create_program": {
+        "title": "Create a Program",
+        "desc": "Programs define the assistance being offered. Each program has a category, benefit type, budget, eligibility conditions, and a multi-step application workflow.",
+        "steps": [
+          "Go to Social Programs → Programs → Programs List",
+          "Click Create",
+          "Fill in the Name (e.g., Emergency Financial Assistance)",
+          "Enter a Description explaining who qualifies and what is provided",
+          "Select a Category (Financial Support, Health Support, Housing, etc.)",
+          "Choose a Benefit Type",
+          "Set Start Date and End Date for the enrollment period",
+          "Set Status to Active to make it visible to applicants",
+          "Click Save"
+        ],
+        "tip": "A program must be Active for employees to see it on the portal. Draft programs are only visible to Managers."
+      },
+      "workflow_steps": {
+        "title": "Configure Workflow Steps",
+        "desc": "Workflow steps define the multi-step form applicants fill out. Each step contains a set of fields.",
+        "steps": [
+          "Go to Social Programs → Programs → Workflow Steps",
+          "Click Create",
+          "Select the Program this step belongs to",
+          "Set the Index (1 for the first step, 2 for second, etc.)",
+          "Enter the Name (e.g., Personal Information)",
+          "Add a Description and Instructions to guide the applicant",
+          "Select Fields to include in this step (text, number, date, file upload, etc.)",
+          "Repeat for each step in the workflow"
+        ],
+        "tip": "The last workflow step should be a Review & Submit page where applicants review all their entries before final submission."
+      },
+      "conditions": {
+        "title": "Set Eligibility Conditions",
+        "desc": "Conditions are evaluated automatically when an employee views a program. Only eligible employees can proceed to apply.",
+        "steps": [
+          "Open a program and go to the Conditions tab",
+          "Click Add a line",
+          "Select a Field Path (e.g., employee income, employment status)",
+          "Choose an Operator (equals, not equals, greater than, less than, contains)",
+          "Enter the Value (e.g., 30000 for income threshold)",
+          "Multiple conditions use AND logic — all must be met"
+        ],
+        "examples": [
+          { "condition": "Income below 30,000 DZD", "field": "income", "op": "≤", "val": "30000" },
+          { "condition": "Must be unemployed", "field": "employment_status", "op": "=", "val": "unemployed" },
+          { "condition": "At least 3 dependents", "field": "dependents", "op": "≥", "val": "3" }
+        ]
+      },
+      "budgets": {
+        "title": "Manage Budgets",
+        "steps": [
+          "Go to Social Programs → Financial → Budgets",
+          "Click Create",
+          "Select the Program to budget for",
+          "Enter the Total Amount allocated",
+          "Set Start / End Date for the budget period",
+          "Click Save"
+        ],
+        "desc": "Budgets are automatically reserved when a Manager accepts an application. The dashboard shows utilization in real time."
+      },
+      "applications": {
+        "title": "Accept or Reject Applications",
+        "steps": [
+          "Go to Social Programs → Applications → Applications List",
+          "Filter by status: Verified",
+          "Open an application and review all information and documents",
+          "Check the Budget tab to confirm funds are available",
+          "Click Accept to approve (budget is reserved automatically)",
+          "Or click Reject and enter a reason"
+        ]
+      },
+      "custom_fields": {
+        "title": "Custom Employee Fields",
+        "steps": [
+          "Go to Social Programs → Configuration → Custom Employee Fields",
+          "Click Create",
+          "Enter a Technical Name (e.g., x_social_ccp_number)",
+          "Enter a Label (display name for users)",
+          "Choose a Type: Char, Integer, Float, Date, Boolean, Selection, Binary",
+          "For Selection type, enter options as [('val1', 'Label 1'), ('val2', 'Label 2')]",
+          "Click Save"
+        ],
+        "desc": "Custom fields can be added to workflow steps in any program. Values entered by applicants sync back to their employee profile."
+      },
+      "scenarios": {
+        "title": "Common Scenarios",
+        "scenario1": "Create a new Housing Support program: 1. Create program with Housing Support category. 2. Add a 3-step workflow (Personal Info, Housing Details, Documents). 3. Add a custom field RIB to Step 2. 4. Set budget to 75,000 DZD. 5. Activate the program."
+      }
+    },
+    "agent": {
+      "title": "Agent Guide",
+      "subtitle": "Review, verify, and manage applications through the pipeline.",
+      "credentials": "Test credentials: agent@uc2.dz / demo123",
+      "review": {
+        "title": "Review a Submitted Application",
+        "steps": [
+          "Go to Social Programs → Applications → Applications List",
+          "Filter the list by status: Submitted",
+          "Click on an application to open it",
+          "Check that all form fields are filled completely",
+          "Review uploaded documents — verify they are legible and valid",
+          "Click Move to Under Review"
+        ],
+        "warn": "If an application is missing required documents or has invalid information, do not move it to Under Review. Reject it instead with a clear reason."
+      },
+      "verify": {
+        "title": "Verify an Application",
+        "steps": [
+          "Filter applications by status: Under Review",
+          "Open the application",
+          "Cross-check employee information against submitted data",
+          "Verify numeric fields (CCP number, RIB, income values) for format validity",
+          "Confirm all required documents are uploaded and not corrupted",
+          "Click Verify to move the application to Verified status"
+        ],
+        "desc": "Once verified, the application becomes available for Manager approval."
+      },
+      "reject": {
+        "title": "Reject an Application",
+        "steps": [
+          "Open the application you want to reject",
+          "Click Reject",
+          "Enter a clear reason (e.g., Missing Bank Statement, Income exceeds program limit)",
+          "The rejection reason is recorded and visible to the employee on the portal"
+        ]
+      },
+      "partners": {
+        "title": "Manage Partner Organizations",
+        "steps": [
+          "Go to Social Programs → Contacts → Partners",
+          "Click Create to add a new partner",
+          "Fill in company name, address, and contact details",
+          "Assign partners to programs via the program's Partners tab",
+          "Applicants select their preferred partner when there are multiple"
+        ],
+        "tip": "If a program has only one partner, the applicant sees it pre-selected. With multiple partners, a dropdown appears on the apply form."
+      },
+      "scenarios": {
+        "title": "Common Scenarios",
+        "scenario1": "Review an Emergency Financial Assistance application: 1. View all submitted applications. 2. Open one for Emergency Financial Assistance. 3. Check ID Proof, Income Proof, and Bank Statement. 4. Move to Under Review. 5. Cross-check CCP Number and income. 6. Verify the application."
+      }
+    },
+    "accountant": {
+      "title": "Accountant Guide",
+      "subtitle": "Process payments, manage accounting transactions, and monitor budgets.",
+      "credentials": "Test credentials: accountant@uc2.dz / demo123",
+      "payment": {
+        "title": "Process a Single Payment",
+        "steps": [
+          "Go to Social Programs → Applications → Applications List",
+          "Filter by status: Accepted",
+          "Open the application",
+          "Review the benefit amount and applicant details",
+          "Click Mark as Paid",
+          "Select the Payment Method and enter the payment date",
+          "Click Confirm"
+        ],
+        "desc": "The application status changes to Paid and the spent amount updates on the budget."
+      },
+      "bulk": {
+        "title": "Bulk Payment Processing",
+        "steps": [
+          "Go to Social Programs → Applications → Applications List",
+          "Filter by status: Accepted",
+          "Select multiple applications using the checkboxes",
+          "Use the Action menu at the top",
+          "Choose Mark as Paid (Batch)",
+          "Grouped accounting entries are generated automatically"
+        ]
+      },
+      "transactions": {
+        "title": "Accounting Transactions",
+        "steps": [
+          "Go to Social Programs → Accounting → Accounting Transactions",
+          "Click Create to record a manual transaction (auto-generated for payments)",
+          "Link the transaction to an Application, Partner, or Advance",
+          "Enter the Amount, Date, and Payment Method",
+          "Add a Reference for audit purposes"
+        ],
+        "desc": "Transactions provide a complete financial audit trail integrated with Odoo's accounting module."
+      },
+      "budgets": {
+        "title": "Budget Monitoring",
+        "steps": [
+          "Go to Social Programs → Financial → Budgets",
+          "View each program's Total Amount, Spent, and Remaining columns",
+          "Use the Dashboard for an at-a-glance view of all budgets, utilization percentages, and application pipeline"
+        ]
+      },
+      "scenarios": {
+        "title": "Common Scenarios",
+        "scenario1": "Process payments and review budget: 1. Filter applications by Accepted. 2. Open an approved Emergency Financial Assistance request. 3. Mark as Paid and record payment method. 4. Create corresponding accounting transaction. 5. Access Budget dashboard and review spent vs. remaining."
+      }
+    },
+    "employee": {
+      "title": "Employee Guide (Portal)",
+      "subtitle": "Browse programs, apply, upload documents, and track your applications through the portal.",
+      "credentials": "Test credentials: employee@uc2.dz / demo123",
+      "portal": {
+        "title": "Access the Portal",
+        "steps": [
+          "Log in at /web/login or directly at /my/home",
+          "The portal home shows four cards:"
+        ],
+        "cards": [
+          { "name": "Available Programs", "url": "/my/programs", "desc": "Count of active programs you can apply to" },
+          { "name": "My Applications", "url": "/my/applications", "desc": "Active and draft applications" },
+          { "name": "History", "url": "/my/applications/history", "desc": "Completed, accepted, paid, and rejected applications" },
+          { "name": "My Expenses", "url": "/my/expenses", "desc": "Expense reports" }
+        ]
+      },
+      "browse": {
+        "title": "Browse Available Programs",
+        "steps": [
+          "Click Available Programs on the portal home",
+          "Browse program cards showing name, category, benefit type, and description",
+          "Use the category tags at the top to filter (e.g., Financial Support, Health Support)",
+          "Click View Details on a program card to see full information"
+        ]
+      },
+      "apply": {
+        "title": "Fill an Application",
+        "steps": [
+          "From a program's detail page, click Apply Now",
+          "If the program has benefit options, select your preferred choice first",
+          "If the program has partners, select one from the dropdown",
+          "Complete each workflow step in order",
+          "Form fields display according to their type:"
+        ],
+        "field_types": [
+          { "type": "Text (Char)", "desc": "Text input — pre-filled from profile if it is a profile field" },
+          { "type": "Integer / Float", "desc": "Number input with validation" },
+          { "type": "Date", "desc": "Date picker" },
+          { "type": "Boolean", "desc": "Yes/No toggle buttons" },
+          { "type": "Selection", "desc": "Dropdown with predefined choices" },
+          { "type": "Monetary / Requested Amount", "desc": "Number input with currency symbol and live calculation display" },
+          { "type": "Attachment", "desc": "File upload with preview (PDF, JPG, PNG)" }
+        ],
+        "tip": "Fields marked with a * are required. You cannot submit the application without filling them."
+      },
+      "documents": {
+        "title": "Upload Documents",
+        "steps": [
+          "For attachment fields, click the file input to select a file from your device",
+          "Accepted formats: PDF, JPG, JPEG, PNG",
+          "After uploading, you can preview images inline or download PDFs",
+          "To replace a file, upload a new one — the old file is automatically replaced"
+        ]
+      },
+      "submit": {
+        "title": "Submit and Track",
+        "steps": [
+          "At any step, click Save to save your progress as a draft",
+          "Use Back and Next to navigate between steps",
+          "A progress bar at the top shows your completion percentage and step status",
+          "On the final step, click Submit to send the application",
+          "After submission, go to My Applications to see the current status"
+        ]
+      },
+      "notifications": {
+        "title": "Notifications",
+        "steps": [
+          "A bell icon in the portal navbar shows unread notification count",
+          "Click the bell to open the notification dropdown",
+          "Notifications appear when your application status changes",
+          "Click Read All to mark all as read, or View All Notifications for the full list"
+        ]
+      },
+      "scenarios": {
+        "title": "Common Scenarios",
+        "scenario1": "Apply for Emergency Financial Assistance: 1. Log in to the portal at /my/programs. 2. Select Emergency Financial Assistance. 3. Complete all 5 workflow steps (Personal Info, Family Info, Employment, Documents, Review). 4. Upload ID Proof, Income Proof, and Bank Statement. 5. Submit and receive confirmation.",
+        "scenario2": "Track your application status: 1. Go to My Applications. 2. See status progression: Draft → Submitted → Under Review → Verified → Accepted → Paid. 3. Click on an accepted application to view payment details. 4. Update your profile info anytime via My Profile."
+      }
+    },
+    "actor_diff": {
+      "title": "Actor Comparison",
+      "subtitle": "What each role can and cannot do across all features.",
+      "headers": ["Capability", "Manager", "Agent", "Accountant", "Employee"],
+      "manager_label": "Manager",
+      "agent_label": "Agent",
+      "accountant_label": "Accountant",
+      "employee_label": "Employee",
+      "full": "✓ Full access",
+      "read": "✓ Read only",
+      "none": "—",
+      "portal_only": "Portal only",
+      "rows": [
+        { "feature": "Create Programs", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Edit Programs", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Activate / Deactivate Programs", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Create Workflow Steps", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Set Eligibility Conditions", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Create / Edit Budgets", "manager": "full", "agent": "none", "accountant": "read", "employee": "none" },
+        { "feature": "View Budgets", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" },
+        { "feature": "Review Applications", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Verify Applications", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Reject Applications", "manager": "full", "agent": "full", "accountant": "none", "employee": "none" },
+        { "feature": "Accept Applications", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Mark Applications as Paid", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "Process Bulk Payments", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "Create Accounting Transactions", "manager": "none", "agent": "none", "accountant": "full", "employee": "none" },
+        { "feature": "View Accounting Transactions", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" },
+        { "feature": "Manage Custom Fields", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Manage Partners", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "View Beneficiaries", "manager": "full", "agent": "read", "accountant": "read", "employee": "none" },
+        { "feature": "Create Beneficiaries", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
+        { "feature": "Access Portal", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Submit Applications", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "Upload Documents", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "View Own Application Status", "manager": "full", "agent": "full", "accountant": "read", "employee": "portal_only" },
+        { "feature": "View All Applications", "manager": "full", "agent": "full", "accountant": "read", "employee": "none" },
+        { "feature": "Edit Own Profile", "manager": "none", "agent": "none", "accountant": "none", "employee": "portal_only" },
+        { "feature": "View Dashboard", "manager": "full", "agent": "read", "accountant": "full", "employee": "none" }
+      ]
+    },
+    "lifecycle": {
+      "title": "Application Lifecycle",
+      "subtitle": "The full path an application takes from creation to payment.",
+      "steps": [
+        { "label": "Draft", "actor": "Employee starts" },
+        { "label": "Submitted", "actor": "Employee submits" },
+        { "label": "Under Review", "actor": "Agent reviews" },
+        { "label": "Verified", "actor": "Agent verifies" },
+        { "label": "Accepted", "actor": "Manager approves" },
+        { "label": "Paid", "actor": "Accountant pays" },
+        { "label": "Rejected", "actor": "Agent / Manager" }
+      ],
+      "status_details": "Status Details",
+      "status_table": [
+        { "status": "draft", "who": "Employee", "what": "Application is started, not yet submitted. Can be resumed later." },
+        { "status": "submitted", "who": "Employee", "what": "Employee completed all steps and submitted. Now visible to Agent." },
+        { "status": "under_review", "who": "Agent", "what": "Agent is actively reviewing documents. Notification sent to employee." },
+        { "status": "verified", "who": "Agent", "what": "Agent confirmed all information is correct. Ready for Manager." },
+        { "status": "accepted", "who": "Manager", "what": "Manager approved. Budget is reserved automatically." },
+        { "status": "paid", "who": "Accountant", "what": "Payment processed and accounting transaction recorded." },
+        { "status": "rejected", "who": "Agent / Manager", "what": "Rejected with reason. Employee sees reason on portal." }
+      ],
+      "tip": "A rejected application cannot be re-submitted. The employee must create a new application."
+    },
+    "test_accounts": {
+      "title": "Test Accounts",
+      "subtitle": "Pre-configured demo accounts for testing all roles.",
+      "headers": ["Role", "Name", "Email", "Password"],
+      "rows": [
+        { "role": "Manager", "name": "Mohamed Amine Khelifi", "email": "manager@uc2.dz", "pass": "demo123", "badge": "purple" },
+        { "role": "Agent", "name": "Amina Zohra Boudraa", "email": "agent@uc2.dz", "pass": "demo123", "badge": "blue" },
+        { "role": "Accountant", "name": "Youcef Hadj", "email": "accountant@uc2.dz", "pass": "demo123", "badge": "red" },
+        { "role": "Employee", "name": "Lynda Boudjemaa", "email": "employee@uc2.dz", "pass": "demo123", "badge": "green" }
+      ]
+    },
+    "table_headers": {
+      "example": "Example",
+      "field": "Field",
+      "op": "Op",
+      "value": "Value",
+      "card": "Card",
+      "link": "Link",
+      "shows": "Shows",
+      "field_type": "Field Type",
+      "how_it_appears": "How It Appears",
+      "who_acts": "Who Acts",
+      "what_happens": "What Happens"
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "subtitle": "Common issues and how to resolve them.",
+      "items": [
+        { "title": "Portal shows No programs available", "body": "Check that: A program exists with Status = Active. The program has a Benefit Type configured. The current date is within the program's Start / End dates. The employee meets all eligibility conditions." },
+        { "title": "Document upload fails", "body": "Accepted formats: PDF, JPG, JPEG, PNG. Max file size is limited by Odoo's system configuration (default 30MB)." },
+        { "title": "User can't see portal menu items", "body": "Ensure the user has the Social Programs Employee group assigned via Settings → Users → Groups." },
+        { "title": "Budget not decreasing after acceptance", "body": "The budget reservation happens automatically when a Manager accepts an application. Verify the application status is Accepted and the program has an active budget." }
+      ]
+    }
+  }
+}

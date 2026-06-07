@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Program Management</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="logo.png" alt="Social Program Management logo">
+        <span data-i18n="shared.logo_alt">Social Programs</span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="#features" data-i18n="shared.navbar.features">Features</a></li>
+        <li><a href="#actors" data-i18n="shared.navbar.actors">Actors</a></li>
+        <li><a href="#workflow" data-i18n="shared.navbar.workflow">How It Works</a></li>
+        <li><a href="docs.html" data-i18n="shared.navbar.docs">Docs</a></li>
+        <li>
+          <div class="lang-switcher" id="langSwitcher">
+            <button data-lang="en" class="active">EN</button>
+            <button data-lang="ar">AR</button>
+            <button data-lang="fr">FR</button>
+          </div>
+        </li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-visual">
+        <img src="logo.png" alt="Social Program Management logo" class="hero-logo">
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span data-i18n="landing.hero.badge">Odoo 18.0 Module</span>
+        </div>
+        <h1 class="t-display">
+          <span data-i18n="landing.hero.title1">Social Program</span><br>
+          <span data-i18n="landing.hero.title2">Management</span>
+        </h1>
+        <p class="t-body" data-i18n="landing.hero.subtitle">Manage social assistance programs end to end: from beneficiary applications and verification to payment processing and accounting.</p>
+        <div class="hero-actions">
+          <a href="#features" class="btn btn-primary">
+            <span data-i18n="landing.hero.cta_explore">Explore Features</span>
+          </a>
+          <a href="docs.html" class="btn btn-secondary">
+            <span data-i18n="landing.cta.btn_docs">Read the Documentation</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <div class="features-layout">
+        <div class="features-intro">
+          <div class="t-label" data-i18n="landing.features.tag">What It Does</div>
+          <h2 class="t-h1" data-i18n="landing.features.title">Everything You Need to Run Social Programs</h2>
+          <p class="t-body" data-i18n="landing.features.subtitle">A complete toolset built on Odoo 18.0 for managing welfare and assistance programs at scale.</p>
+        </div>
+        <div class="features-list" id="featuresList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Actors -->
+  <section class="section" id="actors">
+    <div class="container">
+      <div class="section-badge" data-i18n="landing.actors.tag">Who Uses It</div>
+      <h2 class="t-h1" data-i18n="landing.actors.title">Four Roles, One System</h2>
+      <p class="t-body text-balance" data-i18n="landing.actors.subtitle">Each actor has a distinct set of capabilities within the application lifecycle.</p>
+      <div class="actors-layout" id="actorsLayout"></div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section class="section section-alt" id="workflow">
+    <div class="container">
+      <div class="t-label" data-i18n="landing.workflow.tag">Application Lifecycle</div>
+      <h2 class="t-h1" data-i18n="landing.workflow.title">How It Works</h2>
+      <p class="t-body text-balance" data-i18n="landing.workflow.subtitle">A seamless flow from application submission to payment, with each actor handling their part.</p>
+      <div class="pipeline-layout" id="workflowPipeline"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2 class="t-h1" data-i18n="landing.cta.title">Ready to Get Started?</h2>
+      <p class="t-body" data-i18n="landing.cta.subtitle">Read the full documentation for step-by-step guides covering every role and feature.</p>
+      <div class="cta-actions">
+        <a href="docs.html" class="btn btn-primary">
+          <span data-i18n="landing.cta.btn_docs">Read the Documentation</span>
+        </a>
+        <a href="https://github.com/DEVBakir/social_programs_management" target="_blank" class="btn btn-secondary">
+          <span data-i18n="landing.cta.btn_github">View on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-credit" data-i18n="shared.footer.copyright">2026 Social Program Management. Odoo 18.0 Module.</span>
+      <ul class="footer-links">
+        <li><a href="docs.html" data-i18n="shared.footer.docs">Documentation</a></li>
+        <li><a href="https://github.com/DEVBakir/social_programs_management" target="_blank"><i class="fa-brands fa-github"></i> <span data-i18n="shared.footer.github">GitHub</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+(function() {
+  var currentLang = localStorage.getItem('spm_lang');
+  if (!currentLang) {
+    var browserLang = navigator.language || navigator.userLanguage;
+    currentLang = browserLang && browserLang.toLowerCase().startsWith('ar') ? 'ar' :
+                  browserLang && browserLang.toLowerCase().startsWith('fr') ? 'fr' : 'en';
+    localStorage.setItem('spm_lang', currentLang);
+  }
+
+  var i18n = {};
+
+  function get(obj, path) {
+    return path.split('.').reduce(function(acc, key) {
+      return acc && acc[key] !== undefined ? acc[key] : undefined;
+    }, obj);
+  }
+
+  function setText(el, text) {
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      el.placeholder = text;
+    } else {
+      el.textContent = text;
+    }
+  }
+
+  function escapeHtml(str) {
+    if (typeof str !== 'string') return str;
+    return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = i18n._meta.lang;
+    document.documentElement.dir = i18n._meta.dir;
+    document.title = i18n._meta.lang === 'ar' ? 'إدارة البرامج الاجتماعية' :
+                       i18n._meta.lang === 'fr' ? 'Gestion des Programmes Sociaux' : 'Social Program Management';
+
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+      var path = el.getAttribute('data-i18n');
+      var text = get(i18n, path);
+      if (text !== undefined) setText(el, text);
+    });
+
+    renderFeatures();
+    renderActors();
+    renderWorkflow();
+
+    document.querySelectorAll('.lang-switcher button').forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.lang === currentLang);
+    });
+  }
+
+  function renderFeatures() {
+    var list = document.getElementById('featuresList');
+    if (!list) return;
+    var items = get(i18n, 'landing.features.items') || [];
+    list.innerHTML = items.map(function(item) {
+      return '<div class="feature-item">' +
+        '<div class="feature-marker"></div>' +
+        '<div class="feature-text">' +
+          '<h3>' + escapeHtml(item.title) + '</h3>' +
+          '<p>' + escapeHtml(item.desc) + '</p>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function renderActors() {
+    var layout = document.getElementById('actorsLayout');
+    if (!layout) return;
+    var items = get(i18n, 'landing.actors.items') || [];
+    var classes = ['actor-manager', 'actor-agent', 'actor-accountant', 'actor-employee'];
+    layout.innerHTML = items.map(function(item, i) {
+      return '<div class="actor-item ' + classes[i] + '">' +
+        '<h3>' + escapeHtml(item.name) + '</h3>' +
+        '<div class="actor-role">' + escapeHtml(item.role) + '</div>' +
+        '<p>' + escapeHtml(item.desc) + '</p>' +
+      '</div>';
+    }).join('');
+  }
+
+  function renderWorkflow() {
+    var container = document.getElementById('workflowPipeline');
+    if (!container) return;
+    var steps = get(i18n, 'landing.workflow.steps') || [];
+    var dotClasses = ['pipe-dot-draft','pipe-dot-submitted','pipe-dot-review','pipe-dot-verified','pipe-dot-accepted','pipe-dot-paid','pipe-dot-rejected'];
+    container.innerHTML = steps.map(function(step, i) {
+      return '<div class="pipe-node">' +
+        '<div class="pipe-dot ' + dotClasses[i] + '"></div>' +
+        '<div class="pipe-label">' + escapeHtml(step.label) + '</div>' +
+        '<div class="pipe-actor">' + escapeHtml(step.actor) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function loadLang(lang) {
+    currentLang = lang;
+    localStorage.setItem('spm_lang', lang);
+    fetch('i18n/' + lang + '.json')
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        i18n = data;
+        applyI18n();
+      });
+  }
+
+  document.getElementById('langSwitcher').addEventListener('click', function(e) {
+    if (e.target.dataset.lang) {
+      loadLang(e.target.dataset.lang);
+    }
+  });
+
+  document.querySelector('.nav-toggle').addEventListener('click', function() {
+    var navbar = document.querySelector('.navbar');
+    var open = !navbar.classList.contains('nav-open');
+    navbar.classList.toggle('nav-open');
+    this.setAttribute('aria-expanded', open);
+    var icon = this.querySelector('i');
+    icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+  });
+
+  document.querySelectorAll('.navbar-links a[href^="#"]').forEach(function(link) {
+    link.addEventListener('click', function() {
+      var navbar = document.querySelector('.navbar');
+      navbar.classList.remove('nav-open');
+      var toggle = document.querySelector('.nav-toggle');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.querySelector('i').className = 'fa-solid fa-bars';
+    });
+  });
+
+  loadLang(currentLang);
+})();
+  </script>
+</body>
+</html>

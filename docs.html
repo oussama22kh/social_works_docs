@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation - Social Program Management</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">
+        <img src="logo.png" alt="Social Program Management logo">
+        <span data-i18n="shared.logo_alt">Social Programs</span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="index.html" data-i18n="shared.navbar.home">Home</a></li>
+        <li><a href="#overview" data-i18n="shared.navbar.actors">Actors</a></li>
+        <li>
+          <div class="lang-switcher" id="langSwitcher">
+            <button data-lang="en" class="active">EN</button>
+            <button data-lang="ar">AR</button>
+            <button data-lang="fr">FR</button>
+          </div>
+        </li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <div class="docs-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="docs-sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <img src="logo.png" alt="Social Program Management logo">
+          <span data-i18n="shared.logo_alt">Social Programs</span>
+        </div>
+        <div class="sidebar-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="sidebarSearch" placeholder="Search docs..." autocomplete="off" aria-label="Search documentation">
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Documentation sections">
+        <ul class="toc-list" id="tocList">
+          <li><a href="#overview" data-i18n="docs.toc.overview">Overview</a></li>
+
+          <li class="toc-sep" aria-hidden="true"></li>
+          <li class="toc-parent open">
+            <button class="toc-parent-toggle">
+              <i class="fa-solid fa-crown toc-actor-icon toc-actor-icon--manager"></i>
+              <span data-i18n="docs.toc.manager">Manager</span>
+              <i class="fa-solid fa-chevron-right toc-caret"></i>
+            </button>
+            <ul class="toc-sublist">
+              <li><a href="#mgr-create-program" data-i18n="docs.toc.mgr_create_program">Create a Program</a></li>
+              <li><a href="#mgr-workflow-steps" data-i18n="docs.toc.mgr_workflow_steps">Workflow Steps</a></li>
+              <li><a href="#mgr-conditions" data-i18n="docs.toc.mgr_conditions">Eligibility Conditions</a></li>
+              <li><a href="#mgr-budgets" data-i18n="docs.toc.mgr_budgets">Manage Budgets</a></li>
+              <li><a href="#mgr-applications" data-i18n="docs.toc.mgr_applications">Accept / Reject</a></li>
+              <li><a href="#mgr-custom-fields" data-i18n="docs.toc.mgr_custom_fields">Custom Fields</a></li>
+              <li><a href="#mgr-scenarios" data-i18n="docs.toc.mgr_scenarios">Scenarios</a></li>
+            </ul>
+          </li>
+          <li class="toc-parent">
+            <button class="toc-parent-toggle">
+              <i class="fa-solid fa-clipboard-check toc-actor-icon toc-actor-icon--agent"></i>
+              <span data-i18n="docs.toc.agent">Agent</span>
+              <i class="fa-solid fa-chevron-right toc-caret"></i>
+            </button>
+            <ul class="toc-sublist">
+              <li><a href="#agt-review" data-i18n="docs.toc.agt_review">Review Applications</a></li>
+              <li><a href="#agt-verify" data-i18n="docs.toc.agt_verify">Verify Applications</a></li>
+              <li><a href="#agt-reject" data-i18n="docs.toc.agt_reject">Reject Applications</a></li>
+              <li><a href="#agt-partners" data-i18n="docs.toc.agt_partners">Manage Partners</a></li>
+              <li><a href="#agt-scenarios" data-i18n="docs.toc.agt_scenarios">Scenarios</a></li>
+            </ul>
+          </li>
+          <li class="toc-parent">
+            <button class="toc-parent-toggle">
+              <i class="fa-solid fa-chart-pie toc-actor-icon toc-actor-icon--accountant"></i>
+              <span data-i18n="docs.toc.accountant">Accountant</span>
+              <i class="fa-solid fa-chevron-right toc-caret"></i>
+            </button>
+            <ul class="toc-sublist">
+              <li><a href="#acc-payment" data-i18n="docs.toc.acc_payment">Process a Payment</a></li>
+              <li><a href="#acc-bulk" data-i18n="docs.toc.acc_bulk">Bulk Payments</a></li>
+              <li><a href="#acc-transactions" data-i18n="docs.toc.acc_transactions">Accounting Transactions</a></li>
+              <li><a href="#acc-budgets" data-i18n="docs.toc.acc_budgets">Budget Monitoring</a></li>
+              <li><a href="#acc-scenarios" data-i18n="docs.toc.acc_scenarios">Scenarios</a></li>
+            </ul>
+          </li>
+          <li class="toc-parent">
+            <button class="toc-parent-toggle">
+              <i class="fa-solid fa-user toc-actor-icon toc-actor-icon--employee"></i>
+              <span data-i18n="docs.toc.employee">Employee</span>
+              <i class="fa-solid fa-chevron-right toc-caret"></i>
+            </button>
+            <ul class="toc-sublist">
+              <li><a href="#emp-portal" data-i18n="docs.toc.emp_portal">Access the Portal</a></li>
+              <li><a href="#emp-browse" data-i18n="docs.toc.emp_browse">Browse Programs</a></li>
+              <li><a href="#emp-apply" data-i18n="docs.toc.emp_apply">Fill Application</a></li>
+              <li><a href="#emp-docs" data-i18n="docs.toc.emp_docs">Upload Documents</a></li>
+              <li><a href="#emp-submit" data-i18n="docs.toc.emp_submit">Submit & Track</a></li>
+              <li><a href="#emp-notifications" data-i18n="docs.toc.emp_notifications">Notifications</a></li>
+              <li><a href="#emp-scenarios" data-i18n="docs.toc.emp_scenarios">Scenarios</a></li>
+            </ul>
+          </li>
+          <li class="toc-sep" aria-hidden="true"></li>
+          <li><a href="#actor-diff" data-i18n="docs.toc.actor_diff">Actor Comparison</a></li>
+          <li><a href="#lifecycle" data-i18n="docs.toc.lifecycle">Application Lifecycle</a></li>
+          <li><a href="#test-accounts" data-i18n="docs.toc.test_accounts">Test Accounts</a></li>
+          <li><a href="#troubleshooting" data-i18n="docs.toc.troubleshooting">Troubleshooting</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- MAIN -->
+    <main class="docs-main">
+
+      <!-- OVERVIEW -->
+      <section class="doc-section" id="overview">
+        <h2><i class="fa-solid fa-circle-info doc-heading-icon"></i> <span data-i18n="docs.overview.title">Overview</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.overview.subtitle">What Social Program Management does.</p>
+        <p data-i18n="docs.overview.body">The Social Program Management module is an Odoo 18.0 application...</p>
+      </section>
+
+
+      <!-- MANAGER -->
+      <section class="doc-section" id="manager">
+        <h2><i class="fa-solid fa-crown doc-heading-icon doc-heading-icon--manager"></i> <span data-i18n="docs.manager.title">Manager Guide</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.manager.subtitle">Full access: create programs, manage budgets, configure workflows, accept or reject applications.</p>
+        <div class="doc-callout doc-info" id="mgrCreds"></div>
+        <div id="mgrSections"></div>
+      </section>
+
+      <!-- AGENT -->
+      <section class="doc-section" id="agent">
+        <h2><i class="fa-solid fa-clipboard-check doc-heading-icon doc-heading-icon--agent"></i> <span data-i18n="docs.agent.title">Agent Guide</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.agent.subtitle">Review, verify, and manage applications through the pipeline.</p>
+        <div class="doc-callout doc-info" id="agtCreds"></div>
+        <div id="agtSections"></div>
+      </section>
+
+      <!-- ACCOUNTANT -->
+      <section class="doc-section" id="accountant">
+        <h2><i class="fa-solid fa-chart-pie doc-heading-icon doc-heading-icon--accountant"></i> <span data-i18n="docs.accountant.title">Accountant Guide</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.accountant.subtitle">Process payments, manage accounting transactions, and monitor budgets.</p>
+        <div class="doc-callout doc-info" id="accCreds"></div>
+        <div id="accSections"></div>
+      </section>
+
+      <!-- EMPLOYEE -->
+      <section class="doc-section" id="employee">
+        <h2><i class="fa-solid fa-user doc-heading-icon doc-heading-icon--employee"></i> <span data-i18n="docs.employee.title">Employee Guide (Portal)</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.employee.subtitle">Browse programs, apply, upload documents, and track your applications through the portal.</p>
+        <div class="doc-callout doc-info" id="empCreds"></div>
+        <div id="empSections"></div>
+      </section>
+
+      <!-- ACTOR COMPARISON -->
+      <section class="doc-section" id="actor-diff">
+        <h2><i class="fa-solid fa-users doc-heading-icon"></i> <span data-i18n="docs.actor_diff.title">Actor Comparison</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.actor_diff.subtitle">What each role can and cannot do across all features.</p>
+        <div class="actor-diff-legend" id="actorDiffLegend"></div>
+        <div id="actorDiffTable"></div>
+      </section>
+
+      <!-- LIFECYCLE -->
+      <section class="doc-section" id="lifecycle">
+        <h2><i class="fa-solid fa-arrows-spin doc-heading-icon"></i> <span data-i18n="docs.lifecycle.title">Application Lifecycle</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.lifecycle.subtitle">The full path an application takes from creation to payment.</p>
+        <div class="doc-pipeline" id="lifecyclePipeline"></div>
+        <h3 data-i18n="docs.lifecycle.status_details">Status Details</h3>
+        <div id="lifecycleStatusTable"></div>
+        <div class="doc-callout doc-tip" id="lifecycleTip"></div>
+      </section>
+
+      <!-- TEST ACCOUNTS -->
+      <section class="doc-section" id="test-accounts">
+        <h2><i class="fa-solid fa-key doc-heading-icon"></i> <span data-i18n="docs.test_accounts.title">Test Accounts</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.test_accounts.subtitle">Pre-configured demo accounts for testing all roles.</p>
+        <div id="testAccountsTable"></div>
+      </section>
+
+      <!-- TROUBLESHOOTING -->
+      <section class="doc-section" id="troubleshooting">
+        <h2><i class="fa-solid fa-wrench doc-heading-icon"></i> <span data-i18n="docs.troubleshooting.title">Troubleshooting</span></h2>
+        <p class="doc-subtitle" data-i18n="docs.troubleshooting.subtitle">Common issues and how to resolve them.</p>
+        <div id="troubleshootingList"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <span data-i18n="shared.footer.copyright">&copy; 2026 Social Program Management. Odoo 18.0 Module.</span>
+      <ul class="footer-links">
+        <li><a href="index.html" data-i18n="shared.footer.docs">Home</a></li>
+        <li><a href="https://github.com/DEVBakir/social_programs_management" target="_blank"><i class="fa-brands fa-github"></i> <span data-i18n="shared.footer.github">GitHub</span></a></li>
+      </ul>
+    </div>
+  </footer>
+
+<script>
+(function() {
+  var currentLang = localStorage.getItem('spm_lang');
+  if (!currentLang) {
+    var browserLang = navigator.language || navigator.userLanguage;
+    currentLang = browserLang && browserLang.toLowerCase().startsWith('ar') ? 'ar' :
+                  browserLang && browserLang.toLowerCase().startsWith('fr') ? 'fr' : 'en';
+    localStorage.setItem('spm_lang', currentLang);
+  }
+
+  var i18n = {};
+
+  function get(obj, path) {
+    return path.split('.').reduce(function(acc, key) {
+      return acc && acc[key] !== undefined ? acc[key] : undefined;
+    }, obj);
+  }
+
+  function setText(el, text) {
+    if (!el) return;
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      el.placeholder = text;
+    } else {
+      el.textContent = text;
+    }
+  }
+
+  function escapeHtml(str) {
+    if (typeof str !== 'string') return str;
+    return str.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  function applyI18n() {
+    document.documentElement.lang = i18n._meta.lang;
+    document.documentElement.dir = i18n._meta.dir;
+    document.title = (i18n._meta.lang === 'ar' ? 'التوثيق — ' :
+                       i18n._meta.lang === 'fr' ? 'Documentation — ' : 'Documentation — ') +
+                     (i18n._meta.lang === 'ar' ? 'إدارة البرامج الاجتماعية' :
+                       i18n._meta.lang === 'fr' ? 'Gestion des Programmes Sociaux' : 'Social Program Management');
+
+    // Static text
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+      var path = el.getAttribute('data-i18n');
+      var text = get(i18n, path);
+      if (text !== undefined) setText(el, text);
+    });
+
+    // Sidebar search placeholder
+    var searchInput = document.getElementById('sidebarSearch');
+    if (searchInput) searchInput.placeholder = get(i18n, 'shared.search.placeholder') || 'Search docs...';
+
+    // Render all dynamic sections
+    renderActorGuide('manager', 'mgrCreds', 'mgrSections', [
+      { key: 'create_program', id: 'mgr-create-program' },
+      { key: 'workflow_steps', id: 'mgr-workflow-steps' },
+      { key: 'conditions', id: 'mgr-conditions' },
+      { key: 'budgets', id: 'mgr-budgets' },
+      { key: 'applications', id: 'mgr-applications' },
+      { key: 'custom_fields', id: 'mgr-custom-fields' },
+      { key: 'scenarios', id: 'mgr-scenarios' }
+    ]);
+    renderActorGuide('agent', 'agtCreds', 'agtSections', [
+      { key: 'review', id: 'agt-review' },
+      { key: 'verify', id: 'agt-verify' },
+      { key: 'reject', id: 'agt-reject' },
+      { key: 'partners', id: 'agt-partners' },
+      { key: 'scenarios', id: 'agt-scenarios' }
+    ]);
+    renderActorGuide('accountant', 'accCreds', 'accSections', [
+      { key: 'payment', id: 'acc-payment' },
+      { key: 'bulk', id: 'acc-bulk' },
+      { key: 'transactions', id: 'acc-transactions' },
+      { key: 'budgets', id: 'acc-budgets' },
+      { key: 'scenarios', id: 'acc-scenarios' }
+    ]);
+    renderActorGuide('employee', 'empCreds', 'empSections', [
+      { key: 'portal', id: 'emp-portal' },
+      { key: 'browse', id: 'emp-browse' },
+      { key: 'apply', id: 'emp-apply' },
+      { key: 'documents', id: 'emp-docs' },
+      { key: 'submit', id: 'emp-submit' },
+      { key: 'notifications', id: 'emp-notifications' },
+      { key: 'scenarios', id: 'emp-scenarios' }
+    ]);
+    renderActorDiff();
+    renderLifecycle();
+    renderTestAccounts();
+    renderTroubleshooting();
+
+    // Update switcher
+    document.querySelectorAll('.lang-switcher button').forEach(function(btn) {
+      btn.classList.toggle('active', btn.dataset.lang === currentLang);
+    });
+  }
+
+  function renderActorGuide(actor, credsId, sectionsId, subsections) {
+    var credsEl = document.getElementById(credsId);
+    if (credsEl) {
+      var creds = get(i18n, 'docs.' + actor + '.credentials') || '';
+      credsEl.innerHTML = '<i class="fa-solid fa-circle-info"></i><div>' + escapeHtml(creds) + '</div>';
+    }
+
+    var container = document.getElementById(sectionsId);
+    if (!container) return;
+    var html = '';
+
+    subsections.forEach(function(sub) {
+      var data = get(i18n, 'docs.' + actor + '.' + sub.key);
+      if (!data) return;
+      html += '<h3 id="' + sub.id + '">' + escapeHtml(data.title) + '</h3>';
+      if (data.desc) html += '<p>' + escapeHtml(data.desc) + '</p>';
+
+      if (data.steps) {
+        html += '<ol class="doc-steps">';
+        data.steps.forEach(function(step) {
+          html += '<li>' + escapeHtml(step) + '</li>';
+        });
+        html += '</ol>';
+      }
+
+      // Special: Manager conditions examples table
+      if (sub.key === 'conditions' && data.examples) {
+        var th = get(i18n, 'docs.table_headers') || {};
+        html += '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+        html += '<th>' + escapeHtml(th.example || 'Example') + '</th>';
+        html += '<th>' + escapeHtml(th.field || 'Field') + '</th>';
+        html += '<th>' + escapeHtml(th.op || 'Op') + '</th>';
+        html += '<th>' + escapeHtml(th.value || 'Value') + '</th>';
+        html += '</tr></thead><tbody>';
+        data.examples.forEach(function(ex) {
+          html += '<tr><td>' + escapeHtml(ex.condition) + '</td><td><code>' + escapeHtml(ex.field) + '</code></td><td>' + escapeHtml(ex.op) + '</td><td>' + escapeHtml(ex.val) + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+      }
+
+      // Special: Employee portal cards table
+      if (sub.key === 'portal' && data.cards) {
+        var th = get(i18n, 'docs.table_headers') || {};
+        html += '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+        html += '<th>' + escapeHtml(th.card || 'Card') + '</th>';
+        html += '<th>' + escapeHtml(th.link || 'Link') + '</th>';
+        html += '<th>' + escapeHtml(th.shows || 'Shows') + '</th>';
+        html += '</tr></thead><tbody>';
+        data.cards.forEach(function(card) {
+          html += '<tr><td><strong>' + escapeHtml(card.name) + '</strong></td><td><code>' + escapeHtml(card.url) + '</code></td><td>' + escapeHtml(card.desc) + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+      }
+
+      // Special: Employee field types table
+      if (sub.key === 'apply' && data.field_types) {
+        var th = get(i18n, 'docs.table_headers') || {};
+        html += '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+        html += '<th>' + escapeHtml(th.field_type || 'Field Type') + '</th>';
+        html += '<th>' + escapeHtml(th.how_it_appears || 'How It Appears') + '</th>';
+        html += '</tr></thead><tbody>';
+        data.field_types.forEach(function(ft) {
+          html += '<tr><td><strong>' + escapeHtml(ft.type) + '</strong></td><td>' + escapeHtml(ft.desc) + '</td></tr>';
+        });
+        html += '</tbody></table></div>';
+      }
+
+      if (data.tip) {
+        html += '<div class="doc-callout doc-tip"><i class="fa-solid fa-lightbulb"></i><div>' + escapeHtml(data.tip) + '</div></div>';
+      }
+      if (data.warn) {
+        html += '<div class="doc-callout doc-warn"><i class="fa-solid fa-triangle-exclamation"></i><div>' + escapeHtml(data.warn) + '</div></div>';
+      }
+
+      // Scenario callout
+      if (data.scenario1) {
+        html += '<div class="doc-callout doc-info"><i class="fa-solid fa-play"></i><div>' + escapeHtml(data.scenario1).replace(/\n/g, '<br>') + '</div></div>';
+      }
+      if (data.scenario2) {
+        html += '<div class="doc-callout doc-info"><i class="fa-solid fa-play"></i><div>' + escapeHtml(data.scenario2).replace(/\n/g, '<br>') + '</div></div>';
+      }
+    });
+
+    container.innerHTML = html;
+  }
+
+  function renderActorDiff() {
+    var legend = document.getElementById('actorDiffLegend');
+    if (legend) {
+      legend.innerHTML =
+        '<span class="diff-full">' + (get(i18n, 'docs.actor_diff.full') || '✓ Full access') + '</span>' +
+        '<span class="diff-read">' + (get(i18n, 'docs.actor_diff.read') || '✓ Read only') + '</span>' +
+        '<span class="diff-portal">' + (get(i18n, 'docs.actor_diff.portal_only') || 'Portal only') + '</span>' +
+        '<span class="diff-none">' + (get(i18n, 'docs.actor_diff.none') || '—') + '</span>';
+    }
+
+    var container = document.getElementById('actorDiffTable');
+    if (!container) return;
+    var data = get(i18n, 'docs.actor_diff');
+    if (!data) return;
+
+    var labels = {
+      full: get(i18n, 'docs.actor_diff.full') || '✓ Full access',
+      read: get(i18n, 'docs.actor_diff.read') || '✓ Read only',
+      portal_only: get(i18n, 'docs.actor_diff.portal_only') || 'Portal only',
+      none: get(i18n, 'docs.actor_diff.none') || '—'
+    };
+
+    var html = '<div class="doc-table-wrapper"><table class="actor-diff-table"><thead><tr>';
+    data.headers.forEach(function(h) {
+      html += '<th>' + escapeHtml(h) + '</th>';
+    });
+    html += '</tr></thead><tbody>';
+
+    data.rows.forEach(function(row) {
+      html += '<tr><td>' + escapeHtml(row.feature) + '</td>';
+      ['manager','agent','accountant','employee'].forEach(function(role) {
+        var val = row[role];
+        var cls = val === 'full' ? 'diff-full' : val === 'read' ? 'diff-read' : val === 'portal_only' ? 'diff-portal' : 'diff-none';
+        var text = labels[val] || val;
+        html += '<td class="' + cls + '">' + escapeHtml(text) + '</td>';
+      });
+      html += '</tr>';
+    });
+
+    html += '</tbody></table></div>';
+    container.innerHTML = html;
+  }
+
+  function renderLifecycle() {
+    var pipeline = document.getElementById('lifecyclePipeline');
+    if (pipeline) {
+      var steps = get(i18n, 'docs.lifecycle.steps') || [];
+      var pipeClasses = ['pipe-draft','pipe-submitted','pipe-review','pipe-verified','pipe-accepted','pipe-paid','pipe-rejected'];
+      var icons = ['fa-pen','fa-paper-plane','fa-magnifying-glass','fa-check','fa-thumbs-up','fa-money-bill-wave','fa-ban'];
+      var html = '';
+      steps.forEach(function(step, i) {
+        html += '<div class="pipe-step ' + pipeClasses[i] + '">' +
+          '<div class="pipe-icon"><i class="fa-solid ' + icons[i] + '"></i></div>' +
+          '<div class="pipe-label">' + escapeHtml(step.label) + '</div>' +
+          '<div class="pipe-actor">' + escapeHtml(step.actor) + '</div>' +
+        '</div>';
+        if (i < steps.length - 1) {
+          html += '<div class="pipe-arrow"><i class="fa-solid fa-chevron-right"></i></div>';
+        }
+      });
+      pipeline.innerHTML = html;
+    }
+
+    var statusTable = document.getElementById('lifecycleStatusTable');
+    if (statusTable) {
+      var rows = get(i18n, 'docs.lifecycle.status_table') || [];
+      var th = get(i18n, 'docs.table_headers') || {};
+      var html = '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+      html += '<th>' + escapeHtml(get(i18n, 'docs.lifecycle.status_details') || 'Status') + '</th>';
+      html += '<th>' + escapeHtml(th.who_acts || 'Who Acts') + '</th><th>' + escapeHtml(th.what_happens || 'What Happens') + '</th>';
+      html += '</tr></thead><tbody>';
+      rows.forEach(function(row) {
+        html += '<tr><td><code>' + escapeHtml(row.status) + '</code></td><td>' + escapeHtml(row.who) + '</td><td>' + escapeHtml(row.what) + '</td></tr>';
+      });
+      html += '</tbody></table></div>';
+      statusTable.innerHTML = html;
+    }
+
+    var tip = document.getElementById('lifecycleTip');
+    if (tip) {
+      var tipText = get(i18n, 'docs.lifecycle.tip');
+      if (tipText) {
+        tip.innerHTML = '<i class="fa-solid fa-lightbulb"></i><div>' + escapeHtml(tipText) + '</div>';
+      }
+    }
+  }
+
+  function renderTestAccounts() {
+    var container = document.getElementById('testAccountsTable');
+    if (!container) return;
+    var data = get(i18n, 'docs.test_accounts');
+    if (!data) return;
+
+    var html = '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+    data.headers.forEach(function(h) {
+      html += '<th>' + escapeHtml(h) + '</th>';
+    });
+    html += '</tr></thead><tbody>';
+    data.rows.forEach(function(row) {
+      var badgeClass = row.badge === 'purple' ? 'doc-badge-purple' : row.badge === 'blue' ? 'doc-badge-blue' : row.badge === 'red' ? 'doc-badge-red' : '';
+      html += '<tr>' +
+        '<td><span class="doc-badge ' + badgeClass + '">' + escapeHtml(row.role) + '</span></td>' +
+        '<td>' + escapeHtml(row.name) + '</td>' +
+        '<td><code>' + escapeHtml(row.email) + '</code></td>' +
+        '<td><code>' + escapeHtml(row.pass) + '</code></td>' +
+      '</tr>';
+    });
+    html += '</tbody></table></div>';
+    container.innerHTML = html;
+  }
+
+  function renderTroubleshooting() {
+    var container = document.getElementById('troubleshootingList');
+    if (!container) return;
+    var items = get(i18n, 'docs.troubleshooting.items') || [];
+    var html = '';
+    items.forEach(function(item) {
+      html += '<h3>' + escapeHtml(item.title) + '</h3>';
+      html += '<p>' + escapeHtml(item.body).replace(/\n/g, '<br>') + '</p>';
+    });
+    container.innerHTML = html;
+  }
+
+  function loadLang(lang) {
+    currentLang = lang;
+    localStorage.setItem('spm_lang', lang);
+    fetch('i18n/' + lang + '.json')
+      .then(function(r) { return r.json(); })
+      .then(function(data) {
+        i18n = data;
+        applyI18n();
+      });
+  }
+
+  document.getElementById('langSwitcher').addEventListener('click', function(e) {
+    if (e.target.dataset.lang) {
+      loadLang(e.target.dataset.lang);
+    }
+  });
+
+  document.querySelector('.nav-toggle').addEventListener('click', function() {
+    var navbar = document.querySelector('.navbar');
+    var open = !navbar.classList.contains('nav-open');
+    navbar.classList.toggle('nav-open');
+    this.setAttribute('aria-expanded', open);
+    var icon = this.querySelector('i');
+    icon.className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+  });
+
+  document.querySelectorAll('.navbar-links a[href^="#"]').forEach(function(link) {
+    link.addEventListener('click', function() {
+      var navbar = document.querySelector('.navbar');
+      navbar.classList.remove('nav-open');
+      var toggle = document.querySelector('.nav-toggle');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.querySelector('i').className = 'fa-solid fa-bars';
+    });
+  });
+
+  // Sidebar logic (same as before)
+  var sidebar = document.getElementById('sidebar');
+  var overlay = document.getElementById('sidebarOverlay');
+  var toggle = document.getElementById('sidebarToggle');
+  var search = document.getElementById('sidebarSearch');
+  var tocList = document.getElementById('tocList');
+
+  tocList.querySelectorAll('.toc-parent-toggle').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      this.parentElement.classList.toggle('open');
+    });
+  });
+
+  function openSidebar() { sidebar.classList.add('open'); overlay.classList.add('show'); }
+  function closeSidebar() { sidebar.classList.remove('open'); overlay.classList.remove('show'); }
+  toggle.addEventListener('click', function() {
+    sidebar.classList.contains('open') ? closeSidebar() : openSidebar();
+  });
+  overlay.addEventListener('click', closeSidebar);
+  tocList.querySelectorAll('a').forEach(function(a) {
+    a.addEventListener('click', function() {
+      if (window.innerWidth <= 768) closeSidebar();
+    });
+  });
+
+  // Search filter
+  if (search) {
+    search.addEventListener('input', function() {
+      var q = this.value.toLowerCase().trim();
+      var items = tocList.querySelectorAll('li');
+      var any = false;
+      items.forEach(function(li) {
+        if (li.classList.contains('toc-sep')) return;
+        var a = li.querySelector('a');
+        var btn = li.querySelector('.toc-parent-toggle');
+        var text = (a ? a.textContent : (btn ? btn.textContent : '')).toLowerCase();
+        if (!q || text.indexOf(q) !== -1) {
+          li.classList.remove('toc-hidden');
+          any = true;
+        } else {
+          li.classList.add('toc-hidden');
+        }
+      });
+      var noRes = document.getElementById('tocNoResults');
+      if (!any) {
+        if (!noRes) {
+          noRes = document.createElement('div');
+          noRes.id = 'tocNoResults';
+          noRes.className = 'toc-no-results';
+          noRes.textContent = get(i18n, 'shared.search.no_results') || 'No matching sections.';
+          tocList.appendChild(noRes);
+        }
+        noRes.classList.remove('toc-hidden');
+      } else if (noRes) {
+        noRes.classList.add('toc-hidden');
+      }
+    });
+  }
+
+  // Intersection Observer for active section
+  var sections = document.querySelectorAll('.doc-section[id]');
+  var links = tocList.querySelectorAll('a[href^="#"]');
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        var id = entry.target.getAttribute('id');
+        links.forEach(function(l) { l.classList.remove('active'); });
+        var active = tocList.querySelector('a[href="#' + id + '"]');
+        if (active) {
+          active.classList.add('active');
+          var parent = active.closest('.toc-parent');
+          if (parent) parent.classList.add('open');
+        }
+      }
+    });
+  }, { rootMargin: '-80px 0px -60% 0px' });
+  sections.forEach(function(s) { observer.observe(s); });
+
+  loadLang(currentLang);
+})();
+</script>
+</body>
+</html>
