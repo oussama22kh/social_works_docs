@@ -1,7 +1,7 @@
 {
   "_meta": { "lang": "fr", "dir": "ltr", "name": "Français" },
   "shared": {
-    "logo_alt": "Gestion des Programmes Sociaux",
+    "logo_alt": "Œuvres Sociales",
     "switcher_label": "Langue",
     "search": {
       "no_results": "Aucune section correspondante.",
@@ -16,7 +16,7 @@
       "contact": "Contact"
     },
     "footer": {
-      "copyright": "2026 Gestion des Programmes Sociaux — Module Odoo 18.0",
+      "copyright": "2026 Gestion des Œuvres Sociales, Module Odoo 18.0",
       "github": "GitHub",
       "docs": "Documentation"
     }
@@ -25,8 +25,8 @@
     "hero": {
       "badge": "Module Odoo 18.0",
       "title1": "Gestion des",
-      "title2": "Programmes Sociaux",
-      "subtitle": "Gérez les programmes d'assistance sociale de bout en bout — des demandes des bénéficiaires et de leur vérification au traitement des paiements et à la comptabilité.",
+      "title2": "Œuvres Sociales",
+      "subtitle": "Gérez les programmes d'assistance sociale de bout en bout : des demandes des bénéficiaires et de leur vérification au traitement des paiements et à la comptabilité.",
       "cta_explore": "Explorer les fonctionnalités"
     },
     "features": {
@@ -36,7 +36,7 @@
       "items": [
         { "title": "Gestion des Programmes", "desc": "Créez et gérez des programmes d'assistance avec des budgets configurables, des types de prestations, des conditions d'éligibilité et des partenaires assignés." },
         { "title": "Flux de Demande", "desc": "Formulaires de demande multi-étapes avec des champs dynamiques, des téléchargements de documents, le suivi des progrès et des notifications de statut tout au long du cycle de vie." },
-        { "title": "Accès Basé sur les Rôles", "desc": "Quatre acteurs distincts — Manager, Agent, Comptable et Employé — chacun avec des permissions et des flux de travail sur mesure." },
+        { "title": "Accès Basé sur les Rôles", "desc": "Quatre acteurs distincts: Manager, Agent, Comptable et Employé, chacun avec des permissions et des flux de travail sur mesure." },
         { "title": "Budget et Comptabilité", "desc": "Suivez les budgets par programme avec une utilisation en temps réel. Traitez les paiements et enregistrez les transactions comptables avec des pistes d'audit complètes." },
         { "title": "Avances et Prêts", "desc": "Effectuez des paiements anticipés et gérez des prêts avec des échéanciers de remboursement, le suivi des soldes et la génération de PV (procès-verbal)." },
         { "title": "Portail Libre-Service", "desc": "Les bénéficiaires parcourent les programmes, soumettent des demandes, téléchargent des documents et suivent leur statut via une interface de portail responsive." },
@@ -49,7 +49,7 @@
       "title": "Quatre Rôles, Un Système",
       "subtitle": "Chaque rôle dispose d'un ensemble de capacités distinct dans le cycle de vie de la demande.",
       "items": [
-        { "name": "Manager", "role": "Directeur des Programmes Sociaux", "desc": "Contrôle total : créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes et superviser toutes les opérations.", "tag": "Contrôle Total" },
+        { "name": "Manager", "role": "Directeur des Œuvres Sociales", "desc": "Contrôle total : créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes et superviser toutes les opérations.", "tag": "Contrôle Total" },
         { "name": "Agent", "role": "Agent Social", "desc": "Réviser et vérifier les demandes, vérifier les documents soumis, gérer les organisations partenaires et faire avancer les demandes dans le pipeline.", "tag": "Vérification" },
         { "name": "Comptable", "role": "Utilisateur Comptable", "desc": "Traiter les paiements, créer des transactions comptables, surveiller les budgets, exécuter des rapports financiers et gérer le traitement des paiements groupés.", "tag": "Financier" },
         { "name": "Employé", "role": "Bénéficiaire", "desc": "Parcourir les programmes actifs via le portail, remplir des demandes multi-étapes, télécharger des documents et suivre le statut de la demande.", "tag": "Utilisateur Portail" }
@@ -78,15 +78,15 @@
     "contact": {
       "title": "Contactez-nous",
       "subtitle": "Des questions ou des retours sur le module ? Contactez-nous.",
-      "btn": "Contacter le Responsable",
+      "btn": "Contactez-nous",
       "email_label": "Ou écrivez directement à :"
     }
   },
   "docs": {
     "overview": {
       "title": "Vue d'ensemble",
-      "subtitle": "Ce que fait la Gestion des Programmes Sociaux.",
-      "body": "Le module Gestion des Programmes Sociaux est une application Odoo 18.0 pour gérer les programmes d'assistance et de bien-être social. Il gère le cycle de vie complet : création de programmes avec budgets et conditions, traitement des demandes des bénéficiaires via des flux de travail multi-étapes, gestion des paiements avec intégration comptable, et fourniture d'un portail libre-service pour les demandeurs."
+      "subtitle": "Ce que fait la Gestion des Œuvres Sociales.",
+      "body": "Le module Gestion des Œuvres Sociales est une application Odoo 18.0 pour gérer les programmes d'assistance et de bien-être social. Il gère le cycle de vie complet : création de programmes avec budgets et conditions, traitement des demandes des bénéficiaires via des flux de travail multi-étapes, gestion des paiements avec intégration comptable, et fourniture d'un portail libre-service pour les demandeurs."
     },
 
     "toc": {
@@ -126,13 +126,13 @@
     },
     "manager": {
       "title": "Guide du Manager",
-      "subtitle": "Accès complet — créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes.",
+      "subtitle": "Accès complet: créer des programmes, gérer les budgets, configurer les flux de travail, accepter ou rejeter les demandes.",
       "credentials": "Identifiants de test : manager@uc2.dz / demo123",
       "create_program": {
         "title": "Créer un Programme",
         "desc": "Les programmes définissent l'assistance offerte. Chaque programme a une catégorie, un type de prestation, un budget, des conditions d'éligibilité et un flux de demande multi-étapes.",
         "steps": [
-          "Accédez à Programmes Sociaux → Programmes → Liste des Programmes",
+          "Accédez à Œuvres Sociales → Programmes → Liste des Programmes",
           "Cliquez sur Créer",
           "Remplissez le Nom (ex: Aide Financière d'Urgence)",
           "Entrez une Description expliquant qui est éligible et ce qui est fourni",
@@ -148,7 +148,7 @@
         "title": "Configurer les Étapes du Flux",
         "desc": "Les étapes du flux définissent le formulaire multi-étapes que les demandeurs remplissent. Chaque étape contient un ensemble de champs.",
         "steps": [
-          "Accédez à Programmes Sociaux → Programmes → Étapes du Flux",
+          "Accédez à Œuvres Sociales → Programmes → Étapes du Flux",
           "Cliquez sur Créer",
           "Sélectionnez le Programme auquel appartient cette étape",
           "Définissez l'Index (1 pour la première étape, 2 pour la deuxième, etc.)",
@@ -168,7 +168,7 @@
           "Sélectionnez un Chemin de Champ (ex: revenu employé, statut d'emploi)",
           "Choisissez un Opérateur (égal, différent, supérieur, inférieur, contient)",
           "Entrez la Valeur (ex: 30000 pour le seuil de revenu)",
-          "Les conditions multiples utilisent la logique ET — toutes doivent être remplies"
+          "Les conditions multiples utilisent la logique ET ; toutes doivent être remplies"
         ],
         "examples": [
           { "condition": "Revenu inférieur à 30 000 DZD", "field": "revenu", "op": "≤", "val": "30000" },
@@ -179,7 +179,7 @@
       "budgets": {
         "title": "Gérer les Budgets",
         "steps": [
-          "Accédez à Programmes Sociaux → Financier → Budgets",
+          "Accédez à Œuvres Sociales → Financier → Budgets",
           "Cliquez sur Créer",
           "Sélectionnez le Programme à budgéter",
           "Entrez le Montant Total alloué",
@@ -191,7 +191,7 @@
       "applications": {
         "title": "Accepter ou Rejeter les Demandes",
         "steps": [
-          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Accédez à Œuvres Sociales → Demandes → Liste des Demandes",
           "Filtrez par statut : Vérifié",
           "Ouvrez une demande et révisez toutes les informations et documents",
           "Vérifiez l'onglet Budget pour confirmer la disponibilité des fonds",
@@ -202,7 +202,7 @@
       "custom_fields": {
         "title": "Champs Employés Personnalisés",
         "steps": [
-          "Accédez à Programmes Sociaux → Configuration → Champs Employés Personnalisés",
+          "Accédez à Œuvres Sociales → Configuration → Champs Employés Personnalisés",
           "Cliquez sur Créer",
           "Entrez un Nom Technique (ex: x_social_ccp_number)",
           "Entrez un Libellé (nom d'affichage pour les utilisateurs)",
@@ -224,11 +224,11 @@
       "review": {
         "title": "Réviser une Demande Soumise",
         "steps": [
-          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Accédez à Œuvres Sociales → Demandes → Liste des Demandes",
           "Filtrez la liste par statut : Soumis",
           "Cliquez sur une demande pour l'ouvrir",
           "Vérifiez que tous les champs du formulaire sont complètement remplis",
-          "Révisez les documents téléchargés — vérifiez qu'ils sont lisibles et valides",
+          "Révisez les documents téléchargés ; vérifiez qu'ils sont lisibles et valides",
           "Cliquez sur Passer en Révision"
         ],
         "warn": "Si une demande manque de documents requis ou contient des informations invalides, ne la passez PAS en Révision. Rejetez-la plutôt avec un motif clair."
@@ -257,7 +257,7 @@
       "partners": {
         "title": "Gérer les Organisations Partenaires",
         "steps": [
-          "Accédez à Programmes Sociaux → Contacts → Partenaires",
+          "Accédez à Œuvres Sociales → Contacts → Partenaires",
           "Cliquez sur Créer pour ajouter un nouveau partenaire",
           "Remplissez le nom de l'entreprise, l'adresse et les coordonnées",
           "Assignez des partenaires aux programmes via l'onglet Partenaires du programme",
@@ -277,7 +277,7 @@
       "payment": {
         "title": "Traiter un Paiement Unique",
         "steps": [
-          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Accédez à Œuvres Sociales → Demandes → Liste des Demandes",
           "Filtrez par statut : Accepté",
           "Ouvrez la demande",
           "Révisez le montant de la prestation et les détails du demandeur",
@@ -290,7 +290,7 @@
       "bulk": {
         "title": "Traitement des Paiements Groupés",
         "steps": [
-          "Accédez à Programmes Sociaux → Demandes → Liste des Demandes",
+          "Accédez à Œuvres Sociales → Demandes → Liste des Demandes",
           "Filtrez par statut : Accepté",
           "Sélectionnez plusieurs demandes en utilisant les cases à cocher",
           "Utilisez le menu Actions en haut",
@@ -301,7 +301,7 @@
       "transactions": {
         "title": "Transactions Comptables",
         "steps": [
-          "Accédez à Programmes Sociaux → Comptabilité → Transactions Comptables",
+          "Accédez à Œuvres Sociales → Comptabilité → Transactions Comptables",
           "Cliquez sur Créer pour enregistrer une transaction manuelle (générées automatiquement pour les paiements)",
           "Liez la transaction à une Demande, un Partenaire ou une Avance",
           "Entrez le Montant, la Date et le Mode de Paiement",
@@ -312,7 +312,7 @@
       "budgets": {
         "title": "Surveillance des Budgets",
         "steps": [
-          "Accédez à Programmes Sociaux → Financier → Budgets",
+          "Accédez à Œuvres Sociales → Financier → Budgets",
           "Affichez les colonnes Montant Total, Dépensé et Restant pour chaque programme",
           "Utilisez le Tableau de Bord pour une vue d'ensemble de tous les budgets, des pourcentages d'utilisation et du pipeline des demandes"
         ]
@@ -358,7 +358,7 @@
           "Les champs du formulaire s'affichent selon leur type :"
         ],
         "field_types": [
-          { "type": "Texte (Char)", "desc": "Champ de saisie texte — pré-rempli depuis le profil s'il s'agit d'un champ de profil" },
+          { "type": "Texte (Char)", "desc": "Champ de saisie texte, pré-rempli depuis le profil s'il s'agit d'un champ de profil" },
           { "type": "Entier / Flottant", "desc": "Champ numérique avec validation" },
           { "type": "Date", "desc": "Sélecteur de date" },
           { "type": "Booléen", "desc": "Boutons Oui/Non" },
@@ -374,7 +374,7 @@
           "Pour les champs de pièce jointe, cliquez sur le champ de fichier pour sélectionner un fichier depuis votre appareil",
           "Formats acceptés : PDF, JPG, JPEG, PNG",
           "Après le téléchargement, vous pouvez prévisualiser les images en ligne ou télécharger les PDF",
-          "Pour remplacer un fichier, téléchargez-en un nouveau — l'ancien est automatiquement remplacé"
+          "Pour remplacer un fichier, téléchargez-en un nouveau ; l'ancien est automatiquement remplacé"
         ]
       },
       "submit": {
@@ -412,7 +412,7 @@
       "employee_label": "Employé",
       "full": "✓ Accès complet",
       "read": "✓ Lecture seule",
-      "none": "—",
+      "none": "\u2013",
       "portal_only": "Portail uniquement",
       "rows": [
         { "feature": "Créer des Programmes", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
@@ -497,7 +497,7 @@
       "items": [
         { "title": "Le portail affiche Aucun programme disponible", "body": "Vérifiez que : Un programme existe avec Statut = Actif. Le programme a un Type de Prestation configuré. La date actuelle est dans les dates Début / Fin du programme. L'employé remplit toutes les conditions d'éligibilité." },
         { "title": "Le téléchargement de document échoue", "body": "Formats acceptés : PDF, JPG, JPEG, PNG. La taille maximale du fichier est limitée par la configuration système d'Odoo (défaut 30 Mo)." },
-        { "title": "L'utilisateur ne voit pas les éléments du menu portail", "body": "Assurez-vous que l'utilisateur a le groupe Employé des Programmes Sociaux assigné via Paramètres → Utilisateurs → Groupes." },
+        { "title": "L'utilisateur ne voit pas les éléments du menu portail", "body": "Assurez-vous que l'utilisateur a le groupe Employé des Œuvres Sociales assigné via Paramètres → Utilisateurs → Groupes." },
         { "title": "Le budget ne diminue pas après acceptation", "body": "La réservation du budget se fait automatiquement quand un Manager accepte une demande. Vérifiez que le statut de la demande est Accepté et que le programme a un budget actif." }
       ]
     }

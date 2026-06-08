@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Social Program Management</title>
+  <title>Social Works Management</title>
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -15,8 +15,8 @@
   <nav class="navbar">
     <div class="container">
       <a href="index.html" class="navbar-brand">
-        <img src="logo.png" alt="Social Program Management logo">
-        <span data-i18n="shared.logo_alt">Social Programs</span>
+        <img src="logo.png" alt="Social Works logo">
+        <span data-i18n="shared.logo_alt">Social Works</span>
       </a>
       <ul class="navbar-links">
         <li><a href="#features" data-i18n="shared.navbar.features">Features</a></li>
@@ -42,14 +42,14 @@
   <section class="hero">
     <div class="container">
       <div class="hero-visual">
-        <img src="logo.png" alt="Social Program Management logo" class="hero-logo">
+        <img src="logo.png" alt="Social Works logo" class="hero-logo">
       </div>
       <div class="hero-content">
         <div class="hero-badge">
           <span data-i18n="landing.hero.badge">Odoo 18.0 Module</span>
         </div>
         <h1 class="t-display">
-          <span data-i18n="landing.hero.title1">Social Program</span><br>
+          <span data-i18n="landing.hero.title1">Social Works</span><br>
           <span data-i18n="landing.hero.title2">Management</span>
         </h1>
         <p class="t-body" data-i18n="landing.hero.subtitle">Manage social assistance programs end to end: from beneficiary applications and verification to payment processing and accounting.</p>
@@ -71,7 +71,7 @@
       <div class="features-layout">
         <div class="features-intro">
           <div class="t-label" data-i18n="landing.features.tag">What It Does</div>
-          <h2 class="t-h1" data-i18n="landing.features.title">Everything You Need to Run Social Programs</h2>
+          <h2 class="t-h1" data-i18n="landing.features.title">Everything You Need to Run Social Works</h2>
           <p class="t-body" data-i18n="landing.features.subtitle">A complete toolset built on Odoo 18.0 for managing welfare and assistance programs at scale.</p>
         </div>
         <div class="features-list" id="featuresList"></div>
@@ -133,7 +133,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <span class="footer-credit" data-i18n="shared.footer.copyright">&copy; 2026 Social Program Management &mdash; Odoo 18.0 Module</span>
+      <span class="footer-credit" data-i18n="shared.footer.copyright">&copy; 2026 Social Works Management, Odoo 18.0 Module</span>
       <ul class="footer-links">
         <li><a href="docs.html" data-i18n="shared.footer.docs">Documentation</a></li>
       </ul>
@@ -174,8 +174,8 @@
   function applyI18n() {
     document.documentElement.lang = i18n._meta.lang;
     document.documentElement.dir = i18n._meta.dir;
-    document.title = i18n._meta.lang === 'ar' ? 'إدارة البرامج الاجتماعية' :
-                       i18n._meta.lang === 'fr' ? 'Gestion des Programmes Sociaux' : 'Social Program Management';
+    document.title = i18n._meta.lang === 'ar' ? 'إدارة الخدمات الاجتماعية' :
+                       i18n._meta.lang === 'fr' ? 'Gestion des Œuvres Sociales' : 'Social Works Management';
 
     document.querySelectorAll('[data-i18n]').forEach(function(el) {
       var path = el.getAttribute('data-i18n');

@@ -6,11 +6,11 @@ brand
 
 ## Users
 
-Government officials and social workers evaluating the Social Program Management module. They are non-technical decision-makers and operators who need to understand what the system does, who it is for, and how to use it — quickly and without ambiguity.
+Government officials and social workers evaluating the Social Works module. They are non-technical decision-makers and operators who need to understand what the system does, who it is for, and how to use it — quickly and without ambiguity.
 
 ## Product Purpose
 
-A landing page and documentation surface that presents the Social Program Management Odoo module. It must communicate credibility, explain the actor-based workflow, and guide users to the full documentation — all in English, Arabic, and French.
+A landing page and documentation surface that presents the Social Works Odoo module. It must communicate credibility, explain the actor-based workflow, and guide users to the full documentation — all in English, Arabic, and French.
 
 ## Brand Personality
 

@@ -1,7 +1,7 @@
 {
   "_meta": { "lang": "en", "dir": "ltr", "name": "English" },
   "shared": {
-    "logo_alt": "Social Program Management",
+    "logo_alt": "Social Works",
     "switcher_label": "Language",
     "search": {
       "no_results": "No matching sections.",
@@ -16,7 +16,7 @@
       "contact": "Contact"
     },
     "footer": {
-      "copyright": "2026 Social Program Management — Odoo 18.0 Module",
+      "copyright": "2026 Social Works Management, Odoo 18.0 Module",
       "github": "GitHub",
       "docs": "Documentation"
     }
@@ -24,19 +24,19 @@
   "landing": {
     "hero": {
       "badge": "Odoo 18.0 Module",
-      "title1": "Social Program",
+      "title1": "Social Works",
       "title2": "Management",
-      "subtitle": "Manage social assistance programs end-to-end — from beneficiary applications and verification to payment processing and accounting.",
+      "subtitle": "Manage social assistance programs end-to-end: from beneficiary applications and verification to payment processing and accounting.",
       "cta_explore": "Explore Features"
     },
     "features": {
       "tag": "What It Does",
-      "title": "Everything You Need to Run Social Programs",
+      "title": "Everything You Need to Run Social Works",
       "subtitle": "A complete toolset built on Odoo 18.0 for managing welfare and assistance programs at scale.",
       "items": [
         { "title": "Program Management", "desc": "Create and manage assistance programs with configurable budgets, benefit types, eligibility conditions, and partner assignments." },
         { "title": "Application Workflow", "desc": "Multi-step application forms with dynamic fields, document uploads, progress tracking, and status notifications throughout the lifecycle." },
-        { "title": "Role-Based Access", "desc": "Four distinct actors — Manager, Agent, Accountant, and Employee — each with tailored permissions and workflows." },
+        { "title": "Role-Based Access", "desc": "Four distinct actors: Manager, Agent, Accountant, and Employee, each with tailored permissions and workflows." },
         { "title": "Budget & Accounting", "desc": "Track budgets per program with real-time utilization. Process payments and record accounting transactions with full audit trails." },
         { "title": "Advances & Loans", "desc": "Disburse advance payments and manage loans with repayment schedules, balance tracking, and PV generation." },
         { "title": "Self-Service Portal", "desc": "Beneficiaries browse programs, submit applications, upload documents, and track status through a responsive portal interface." },
@@ -49,7 +49,7 @@
       "title": "Four Roles, One System",
       "subtitle": "Each actor has a distinct set of capabilities within the application lifecycle.",
       "items": [
-        { "name": "Manager", "role": "Social Programs Director", "desc": "Full control: create programs, manage budgets, configure workflows, accept or reject applications, and oversee all operations.", "tag": "Full Control" },
+        { "name": "Manager", "role": "Social Works Director", "desc": "Full control: create programs, manage budgets, configure workflows, accept or reject applications, and oversee all operations.", "tag": "Full Control" },
         { "name": "Agent", "role": "Social Agent", "desc": "Reviews and verifies applications, checks submitted documents, manages partner organizations, and moves applications through the pipeline.", "tag": "Verification" },
         { "name": "Accountant", "role": "Accounting User", "desc": "Processes payments, creates accounting transactions, monitors budgets, runs financial reports, and handles bulk payment processing.", "tag": "Financial" },
         { "name": "Employee", "role": "Beneficiary", "desc": "Browses active programs through the portal, completes multi-step applications, uploads documents, and tracks application status.", "tag": "Portal User" }
@@ -78,15 +78,15 @@
     "contact": {
       "title": "Contact Us",
       "subtitle": "Have questions or feedback about the module? Get in touch.",
-      "btn": "Email the Maintainer",
+      "btn": "Contact Us",
       "email_label": "Or write directly to:"
     }
   },
   "docs": {
     "overview": {
       "title": "Overview",
-      "subtitle": "What Social Program Management does.",
-      "body": "The Social Program Management module is an Odoo 18.0 application for managing social assistance and welfare programs. It handles the full lifecycle: creating programs with budgets and conditions, processing beneficiary applications through multi-step workflows, managing payments with accounting integration, and providing a self-service portal for applicants."
+      "subtitle": "What Social Works Management does.",
+      "body": "The Social Works Management module is an Odoo 18.0 application for managing social assistance and welfare programs. It handles the full lifecycle: creating programs with budgets and conditions, processing beneficiary applications through multi-step workflows, managing payments with accounting integration, and providing a self-service portal for applicants."
     },
 
     "toc": {
@@ -126,13 +126,13 @@
     },
     "manager": {
       "title": "Manager Guide",
-      "subtitle": "Full access — create programs, manage budgets, configure workflows, accept or reject applications.",
+      "subtitle": "Full access: create programs, manage budgets, configure workflows, accept or reject applications.",
       "credentials": "Test credentials: manager@uc2.dz / demo123",
       "create_program": {
         "title": "Create a Program",
         "desc": "Programs define the assistance being offered. Each program has a category, benefit type, budget, eligibility conditions, and a multi-step application workflow.",
         "steps": [
-          "Go to Social Programs → Programs → Programs List",
+          "Go to Social Works → Programs → Programs List",
           "Click Create",
           "Fill in the Name (e.g., Emergency Financial Assistance)",
           "Enter a Description explaining who qualifies and what is provided",
@@ -148,7 +148,7 @@
         "title": "Configure Workflow Steps",
         "desc": "Workflow steps define the multi-step form applicants fill out. Each step contains a set of fields.",
         "steps": [
-          "Go to Social Programs → Programs → Workflow Steps",
+          "Go to Social Works → Programs → Workflow Steps",
           "Click Create",
           "Select the Program this step belongs to",
           "Set the Index (1 for the first step, 2 for second, etc.)",
@@ -168,7 +168,7 @@
           "Select a Field Path (e.g., employee income, employment status)",
           "Choose an Operator (equals, not equals, greater than, less than, contains)",
           "Enter the Value (e.g., 30000 for income threshold)",
-          "Multiple conditions use AND logic — all must be met"
+          "Multiple conditions use AND logic; all must be met"
         ],
         "examples": [
           { "condition": "Income below 30,000 DZD", "field": "income", "op": "≤", "val": "30000" },
@@ -179,7 +179,7 @@
       "budgets": {
         "title": "Manage Budgets",
         "steps": [
-          "Go to Social Programs → Financial → Budgets",
+          "Go to Social Works → Financial → Budgets",
           "Click Create",
           "Select the Program to budget for",
           "Enter the Total Amount allocated",
@@ -191,7 +191,7 @@
       "applications": {
         "title": "Accept or Reject Applications",
         "steps": [
-          "Go to Social Programs → Applications → Applications List",
+          "Go to Social Works → Applications → Applications List",
           "Filter by status: Verified",
           "Open an application and review all information and documents",
           "Check the Budget tab to confirm funds are available",
@@ -202,7 +202,7 @@
       "custom_fields": {
         "title": "Custom Employee Fields",
         "steps": [
-          "Go to Social Programs → Configuration → Custom Employee Fields",
+          "Go to Social Works → Configuration → Custom Employee Fields",
           "Click Create",
           "Enter a Technical Name (e.g., x_social_ccp_number)",
           "Enter a Label (display name for users)",
@@ -224,11 +224,11 @@
       "review": {
         "title": "Review a Submitted Application",
         "steps": [
-          "Go to Social Programs → Applications → Applications List",
+          "Go to Social Works → Applications → Applications List",
           "Filter the list by status: Submitted",
           "Click on an application to open it",
           "Check that all form fields are filled completely",
-          "Review uploaded documents — verify they are legible and valid",
+          "Review uploaded documents; verify they are legible and valid",
           "Click Move to Under Review"
         ],
         "warn": "If an application is missing required documents or has invalid information, do not move it to Under Review. Reject it instead with a clear reason."
@@ -257,7 +257,7 @@
       "partners": {
         "title": "Manage Partner Organizations",
         "steps": [
-          "Go to Social Programs → Contacts → Partners",
+          "Go to Social Works → Contacts → Partners",
           "Click Create to add a new partner",
           "Fill in company name, address, and contact details",
           "Assign partners to programs via the program's Partners tab",
@@ -277,7 +277,7 @@
       "payment": {
         "title": "Process a Single Payment",
         "steps": [
-          "Go to Social Programs → Applications → Applications List",
+          "Go to Social Works → Applications → Applications List",
           "Filter by status: Accepted",
           "Open the application",
           "Review the benefit amount and applicant details",
@@ -290,7 +290,7 @@
       "bulk": {
         "title": "Bulk Payment Processing",
         "steps": [
-          "Go to Social Programs → Applications → Applications List",
+          "Go to Social Works → Applications → Applications List",
           "Filter by status: Accepted",
           "Select multiple applications using the checkboxes",
           "Use the Action menu at the top",
@@ -301,7 +301,7 @@
       "transactions": {
         "title": "Accounting Transactions",
         "steps": [
-          "Go to Social Programs → Accounting → Accounting Transactions",
+          "Go to Social Works → Accounting → Accounting Transactions",
           "Click Create to record a manual transaction (auto-generated for payments)",
           "Link the transaction to an Application, Partner, or Advance",
           "Enter the Amount, Date, and Payment Method",
@@ -312,7 +312,7 @@
       "budgets": {
         "title": "Budget Monitoring",
         "steps": [
-          "Go to Social Programs → Financial → Budgets",
+          "Go to Social Works → Financial → Budgets",
           "View each program's Total Amount, Spent, and Remaining columns",
           "Use the Dashboard for an at-a-glance view of all budgets, utilization percentages, and application pipeline"
         ]
@@ -358,7 +358,7 @@
           "Form fields display according to their type:"
         ],
         "field_types": [
-          { "type": "Text (Char)", "desc": "Text input — pre-filled from profile if it is a profile field" },
+          { "type": "Text (Char)", "desc": "Text input, pre-filled from profile if it is a profile field" },
           { "type": "Integer / Float", "desc": "Number input with validation" },
           { "type": "Date", "desc": "Date picker" },
           { "type": "Boolean", "desc": "Yes/No toggle buttons" },
@@ -374,7 +374,7 @@
           "For attachment fields, click the file input to select a file from your device",
           "Accepted formats: PDF, JPG, JPEG, PNG",
           "After uploading, you can preview images inline or download PDFs",
-          "To replace a file, upload a new one — the old file is automatically replaced"
+          "To replace a file, upload a new one; the old file is automatically replaced"
         ]
       },
       "submit": {
@@ -412,7 +412,7 @@
       "employee_label": "Employee",
       "full": "✓ Full access",
       "read": "✓ Read only",
-      "none": "—",
+      "none": "\u2013",
       "portal_only": "Portal only",
       "rows": [
         { "feature": "Create Programs", "manager": "full", "agent": "none", "accountant": "none", "employee": "none" },
@@ -497,7 +497,7 @@
       "items": [
         { "title": "Portal shows No programs available", "body": "Check that: A program exists with Status = Active. The program has a Benefit Type configured. The current date is within the program's Start / End dates. The employee meets all eligibility conditions." },
         { "title": "Document upload fails", "body": "Accepted formats: PDF, JPG, JPEG, PNG. Max file size is limited by Odoo's system configuration (default 30MB)." },
-        { "title": "User can't see portal menu items", "body": "Ensure the user has the Social Programs Employee group assigned via Settings → Users → Groups." },
+        { "title": "User can't see portal menu items", "body": "Ensure the user has the Social Works Employee group assigned via Settings → Users → Groups." },
         { "title": "Budget not decreasing after acceptance", "body": "The budget reservation happens automatically when a Manager accepts an application. Verify the application status is Accepted and the program has an active budget." }
       ]
     }

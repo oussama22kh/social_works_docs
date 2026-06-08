@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════
-   Social Program Management — Landing Page
+   Social Works — Landing Page
    Design System: Restrained, Official, Clear
    ═══════════════════════════════════════════════ */
 
@@ -98,7 +98,7 @@ body {
   font-family: var(--font-sans);
   color: var(--text-primary);
   background: var(--bg);
-  line-height: 1.6;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -160,7 +160,7 @@ body {
   font-size: 0.7rem;
   font-weight: 600;
   padding: 4px 12px;
-  border-radius: 50px;
+  border-radius: var(--radius-md);
   background: var(--accent-bg);
   color: var(--accent-dark);
   margin-bottom: var(--space-4);
@@ -189,6 +189,15 @@ body {
 
 .section-alt {
   background: var(--surface-raised);
+}
+
+.text-balance { max-width: 55ch; }
+
+.cta-actions {
+  display: flex;
+  gap: var(--space-3);
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 /* ═══════════════════════════════════════════════
@@ -237,15 +246,6 @@ body {
   list-style: none;
 }
 
-.text-balance { max-width: 55ch; }
-
-.cta-actions {
-  display: flex;
-  gap: var(--space-3);
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
 .navbar-links a {
   text-decoration: none;
   color: var(--text-secondary);
@@ -256,6 +256,12 @@ body {
 
 .navbar-links a:hover {
   color: var(--text-primary);
+}
+
+.navbar-links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
 }
 
 .nav-toggle {
@@ -382,7 +388,7 @@ body {
 .btn-primary:hover {
   background: var(--accent-dark);
   transform: translateY(-1px);
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 }
 
 .btn-secondary {
@@ -394,6 +400,11 @@ body {
 .btn-secondary:hover {
   background: var(--surface-raised);
   border-color: var(--text-tertiary);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* ═══════════════════════════════════════════════
@@ -573,11 +584,15 @@ body {
   letter-spacing: 0.05em;
   color: var(--text-primary);
   margin-bottom: var(--space-1);
+  white-space: nowrap;
 }
 
 .pipe-actor {
   font-size: 0.75rem;
   color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* ═══════════════════════════════════════════════
@@ -1136,7 +1151,7 @@ body {
 /* Pipeline in docs */
 .doc-pipeline {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0;
   margin: var(--space-5) 0 var(--space-7);
   border: 1px solid var(--border);
@@ -1146,12 +1161,16 @@ body {
 }
 
 .doc-pipeline .pipe-step {
-  flex: 1;
-  min-width: 100px;
+  flex: 1 1 0;
+  min-width: 0;
   padding: var(--space-5) var(--space-4);
   text-align: center;
   position: relative;
   background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
 }
 
 .doc-pipeline .pipe-icon {
@@ -1175,11 +1194,16 @@ body {
   letter-spacing: 0.04em;
   color: var(--text-primary);
   margin-bottom: var(--space-1);
+  white-space: nowrap;
 }
 
 .doc-pipeline .pipe-actor {
   font-size: 0.72rem;
   color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
 }
 
 .doc-pipeline .pipe-draft .pipe-icon { color: var(--pipeline-draft); }
