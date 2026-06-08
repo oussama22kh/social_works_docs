@@ -20,7 +20,7 @@
       </a>
       <ul class="navbar-links">
         <li><a href="index.html" data-i18n="shared.navbar.home">Home</a></li>
-        <li><a href="#overview" data-i18n="shared.navbar.actors">Actors</a></li>
+        <li><a href="#overview" data-i18n="docs.toc.overview">Overview</a></li>
         <li>
           <div class="lang-switcher" id="langSwitcher">
             <button data-lang="en" class="active">EN</button>
@@ -208,10 +208,9 @@
 
   <footer class="footer">
     <div class="container">
-      <span data-i18n="shared.footer.copyright">&copy; 2026 Social Program Management. Odoo 18.0 Module.</span>
+      <span data-i18n="shared.footer.copyright">&copy; 2026 Social Program Management &mdash; Odoo 18.0 Module</span>
       <ul class="footer-links">
         <li><a href="index.html" data-i18n="shared.footer.docs">Home</a></li>
-        <li><a href="https://github.com/DEVBakir/social_programs_management" target="_blank"><i class="fa-brands fa-github"></i> <span data-i18n="shared.footer.github">GitHub</span></a></li>
       </ul>
     </div>
   </footer>
@@ -464,12 +463,16 @@
     if (statusTable) {
       var rows = get(i18n, 'docs.lifecycle.status_table') || [];
       var th = get(i18n, 'docs.table_headers') || {};
-      var html = '<div class="doc-table-wrapper"><table class="doc-table"><thead><tr>';
+      var html = '<div class="doc-table-wrapper"><table class="doc-table lifecycle-status-table"><thead><tr>';
       html += '<th>' + escapeHtml(get(i18n, 'docs.lifecycle.status_details') || 'Status') + '</th>';
       html += '<th>' + escapeHtml(th.who_acts || 'Who Acts') + '</th><th>' + escapeHtml(th.what_happens || 'What Happens') + '</th>';
       html += '</tr></thead><tbody>';
       rows.forEach(function(row) {
-        html += '<tr><td><code>' + escapeHtml(row.status) + '</code></td><td>' + escapeHtml(row.who) + '</td><td>' + escapeHtml(row.what) + '</td></tr>';
+        html += '<tr data-status="' + row.code + '">' +
+          '<td data-label="' + escapeHtml(get(i18n, 'docs.lifecycle.status_details') || 'Status') + '"><code>' + escapeHtml(row.status) + '</code></td>' +
+          '<td data-label="' + escapeHtml(th.who_acts || 'Who Acts') + '">' + escapeHtml(row.who) + '</td>' +
+          '<td data-label="' + escapeHtml(th.what_happens || 'What Happens') + '">' + escapeHtml(row.what) + '</td>' +
+        '</tr>';
       });
       html += '</tbody></table></div>';
       statusTable.innerHTML = html;
@@ -496,7 +499,7 @@
     });
     html += '</tr></thead><tbody>';
     data.rows.forEach(function(row) {
-      var badgeClass = row.badge === 'purple' ? 'doc-badge-purple' : row.badge === 'blue' ? 'doc-badge-blue' : row.badge === 'red' ? 'doc-badge-red' : '';
+      var badgeClass = row.badge === 'purple' ? 'doc-badge-purple' : row.badge === 'blue' ? 'doc-badge-blue' : row.badge === 'red' ? 'doc-badge-red' : row.badge === 'green' ? 'doc-badge-green' : '';
       html += '<tr>' +
         '<td><span class="doc-badge ' + badgeClass + '">' + escapeHtml(row.role) + '</span></td>' +
         '<td>' + escapeHtml(row.name) + '</td>' +

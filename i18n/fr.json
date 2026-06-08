@@ -12,7 +12,8 @@
       "docs": "Docs",
       "features": "Fonctionnalités",
       "actors": "Acteurs",
-      "workflow": "Comment ça marche"
+      "workflow": "Comment ça marche",
+      "contact": "Contact"
     },
     "footer": {
       "copyright": "2026 Gestion des Programmes Sociaux — Module Odoo 18.0",
@@ -26,8 +27,7 @@
       "title1": "Gestion des",
       "title2": "Programmes Sociaux",
       "subtitle": "Gérez les programmes d'assistance sociale de bout en bout — des demandes des bénéficiaires et de leur vérification au traitement des paiements et à la comptabilité.",
-      "cta_explore": "Explorer les fonctionnalités",
-      "cta_see": "Voir comment ça marche"
+      "cta_explore": "Explorer les fonctionnalités"
     },
     "features": {
       "tag": "Ce qu'il fait",
@@ -69,19 +69,17 @@
         { "label": "Rejeté", "actor": "Agent / Manager" }
       ]
     },
-    "stats": {
-      "items": [
-        { "value": "20+", "label": "Modèles Définis" },
-        { "value": "19", "label": "Fichiers Vue XML" },
-        { "value": "4", "label": "Rôles d'Acteur" },
-        { "value": "18.0", "label": "Version Odoo" }
-      ]
-    },
     "cta": {
       "title": "Prêt à commencer ?",
       "subtitle": "Lisez la documentation complète pour des guides étape par étape couvrant chaque rôle et fonctionnalité.",
       "btn_docs": "Lire la documentation",
       "btn_github": "Voir sur GitHub"
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "subtitle": "Des questions ou des retours sur le module ? Contactez-nous.",
+      "btn": "Contacter le Responsable",
+      "email_label": "Ou écrivez directement à :"
     }
   },
   "docs": {
@@ -459,13 +457,13 @@
       ],
       "status_details": "Détails des Statuts",
       "status_table": [
-        { "status": "Brouillon", "who": "Employé", "what": "La demande est commencée, pas encore soumise. Peut être reprise plus tard." },
-        { "status": "Soumis", "who": "Employé", "what": "L'employé a complété toutes les étapes et soumis. Maintenant visible par l'agent." },
-        { "status": "En Révision", "who": "Agent", "what": "L'agent révise activement les documents. Notification envoyée à l'employé." },
-        { "status": "Vérifié", "who": "Agent", "what": "L'agent a confirmé que toutes les informations sont correctes. Prêt pour le manager." },
-        { "status": "Accepté", "who": "Manager", "what": "Le manager a approuvé. Le budget est réservé automatiquement." },
-        { "status": "Payé", "who": "Comptable", "what": "Paiement traité et transaction comptable enregistrée." },
-        { "status": "Rejeté", "who": "Agent / Manager", "what": "Rejeté avec motif. L'employé voit le motif sur le portail." }
+        { "code": "draft", "status": "Brouillon", "who": "Employé", "what": "La demande est commencée, pas encore soumise. Peut être reprise plus tard." },
+        { "code": "submitted", "status": "Soumis", "who": "Employé", "what": "L'employé a complété toutes les étapes et soumis. Maintenant visible par l'agent." },
+        { "code": "under_review", "status": "En Révision", "who": "Agent", "what": "L'agent révise activement les documents. Notification envoyée à l'employé." },
+        { "code": "verified", "status": "Vérifié", "who": "Agent", "what": "L'agent a confirmé que toutes les informations sont correctes. Prêt pour le manager." },
+        { "code": "accepted", "status": "Accepté", "who": "Manager", "what": "Le manager a approuvé. Le budget est réservé automatiquement." },
+        { "code": "paid", "status": "Payé", "who": "Comptable", "what": "Paiement traité et transaction comptable enregistrée." },
+        { "code": "rejected", "status": "Rejeté", "who": "Agent / Manager", "what": "Rejeté avec motif. L'employé voit le motif sur le portail." }
       ],
       "tip": "Une demande rejetée ne peut pas être resoumise. L'employé doit créer une nouvelle demande."
     },

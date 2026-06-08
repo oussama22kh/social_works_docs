@@ -12,7 +12,8 @@
       "docs": "Docs",
       "features": "Features",
       "actors": "Actors",
-      "workflow": "How It Works"
+      "workflow": "How It Works",
+      "contact": "Contact"
     },
     "footer": {
       "copyright": "2026 Social Program Management — Odoo 18.0 Module",
@@ -26,8 +27,7 @@
       "title1": "Social Program",
       "title2": "Management",
       "subtitle": "Manage social assistance programs end-to-end — from beneficiary applications and verification to payment processing and accounting.",
-      "cta_explore": "Explore Features",
-      "cta_see": "See How It Works"
+      "cta_explore": "Explore Features"
     },
     "features": {
       "tag": "What It Does",
@@ -69,19 +69,17 @@
         { "label": "Rejected", "actor": "Agent / Manager" }
       ]
     },
-    "stats": {
-      "items": [
-        { "value": "20+", "label": "Model Definitions" },
-        { "value": "19", "label": "XML View Files" },
-        { "value": "4", "label": "Actor Roles" },
-        { "value": "18.0", "label": "Odoo Version" }
-      ]
-    },
     "cta": {
       "title": "Ready to Get Started?",
       "subtitle": "Read the full documentation for step-by-step guides covering every role and feature.",
       "btn_docs": "Read the Documentation",
       "btn_github": "View on GitHub"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "subtitle": "Have questions or feedback about the module? Get in touch.",
+      "btn": "Email the Maintainer",
+      "email_label": "Or write directly to:"
     }
   },
   "docs": {
@@ -459,13 +457,13 @@
       ],
       "status_details": "Status Details",
       "status_table": [
-        { "status": "draft", "who": "Employee", "what": "Application is started, not yet submitted. Can be resumed later." },
-        { "status": "submitted", "who": "Employee", "what": "Employee completed all steps and submitted. Now visible to Agent." },
-        { "status": "under_review", "who": "Agent", "what": "Agent is actively reviewing documents. Notification sent to employee." },
-        { "status": "verified", "who": "Agent", "what": "Agent confirmed all information is correct. Ready for Manager." },
-        { "status": "accepted", "who": "Manager", "what": "Manager approved. Budget is reserved automatically." },
-        { "status": "paid", "who": "Accountant", "what": "Payment processed and accounting transaction recorded." },
-        { "status": "rejected", "who": "Agent / Manager", "what": "Rejected with reason. Employee sees reason on portal." }
+        { "code": "draft", "status": "draft", "who": "Employee", "what": "Application is started, not yet submitted. Can be resumed later." },
+        { "code": "submitted", "status": "submitted", "who": "Employee", "what": "Employee completed all steps and submitted. Now visible to Agent." },
+        { "code": "under_review", "status": "under_review", "who": "Agent", "what": "Agent is actively reviewing documents. Notification sent to employee." },
+        { "code": "verified", "status": "verified", "who": "Agent", "what": "Agent confirmed all information is correct. Ready for Manager." },
+        { "code": "accepted", "status": "accepted", "who": "Manager", "what": "Manager approved. Budget is reserved automatically." },
+        { "code": "paid", "status": "paid", "who": "Accountant", "what": "Payment processed and accounting transaction recorded." },
+        { "code": "rejected", "status": "rejected", "who": "Agent / Manager", "what": "Rejected with reason. Employee sees reason on portal." }
       ],
       "tip": "A rejected application cannot be re-submitted. The employee must create a new application."
     },
